@@ -1,8 +1,5669 @@
 {
   "hall": "楽園蒲田店",
   "target_date": "20261128",
-  "generated_at": "2026-11-29T07:30:25.999210+09:00",
-  "data_asof": "20261127",
-  "skipped": true,
-  "note": "target_date のデータがまだ無い（ana-slo未公開、または取り込み未完了）"
+  "generated_at": "2026-11-29T11:41:28.413810+09:00",
+  "data_asof": "20261128",
+  "data_lag_days": 0,
+  "traffic_stratum": "中稼働",
+  "excluded_new_machines": [
+    "ハイハイシオサイRe"
+  ],
+  "axes": {
+    "machine": {
+      "hot": [
+        {
+          "name": "からくりサーカス2",
+          "today_mean_diff": 5381.0,
+          "today_win_rate": 1.0,
+          "edge": 642.7,
+          "pct": 1.0,
+          "n_machines": 5,
+          "mean_games": 3144.3,
+          "games_ratio": 0.901
+        },
+        {
+          "name": "バンドリ！",
+          "today_mean_diff": -380.5,
+          "today_win_rate": 0.25,
+          "edge": 404.6,
+          "pct": 0.986,
+          "n_machines": 4,
+          "mean_games": 3636.7,
+          "games_ratio": 1.042
+        },
+        {
+          "name": "甲鉄城のカバネリ 海門(うなと)決戦",
+          "today_mean_diff": 534.8,
+          "today_win_rate": 0.472,
+          "edge": 401.0,
+          "pct": 0.971,
+          "n_machines": 42,
+          "mean_games": 5779.1,
+          "games_ratio": 1.656
+        },
+        {
+          "name": "戦国乙女4 戦乱に閃く炯眼の軍師",
+          "today_mean_diff": 96.0,
+          "today_win_rate": 1.0,
+          "edge": 373.4,
+          "pct": 0.957,
+          "n_machines": 4,
+          "mean_games": 2513.3,
+          "games_ratio": 0.72
+        },
+        {
+          "name": "バジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION",
+          "today_mean_diff": 119.5,
+          "today_win_rate": 0.5,
+          "edge": 361.3,
+          "pct": 0.943,
+          "n_machines": 4,
+          "mean_games": 2907.9,
+          "games_ratio": 0.833
+        }
+      ],
+      "cold": [
+        {
+          "name": "Vivy ‐Fluorite Eye's Song‐",
+          "today_mean_diff": -1580.6,
+          "today_win_rate": 0.0,
+          "edge": -556.2,
+          "pct": 0.014,
+          "n_machines": 5,
+          "mean_games": 3828.8,
+          "games_ratio": 1.097
+        },
+        {
+          "name": "ゴジラ対エヴァンゲリオン 2",
+          "today_mean_diff": 245.1,
+          "today_win_rate": 0.429,
+          "edge": -514.4,
+          "pct": 0.029,
+          "n_machines": 7,
+          "mean_games": 4406.9,
+          "games_ratio": 1.262
+        },
+        {
+          "name": "邪神ちゃんドロップキック",
+          "today_mean_diff": -2119.0,
+          "today_win_rate": 0.0,
+          "edge": -411.3,
+          "pct": 0.043,
+          "n_machines": 10,
+          "mean_games": 2942.0,
+          "games_ratio": 0.843
+        },
+        {
+          "name": "ゴッドイーター リザレクション",
+          "today_mean_diff": -237.5,
+          "today_win_rate": 0.5,
+          "edge": -401.2,
+          "pct": 0.057,
+          "n_machines": 6,
+          "mean_games": 2519.5,
+          "games_ratio": 0.722
+        },
+        {
+          "name": "魔法少女にあこがれて",
+          "today_mean_diff": 12.2,
+          "today_win_rate": 0.5,
+          "edge": -401.0,
+          "pct": 0.071,
+          "n_machines": 4,
+          "mean_games": 4594.2,
+          "games_ratio": 1.316
+        }
+      ]
+    },
+    "kakuban": {
+      "applicable": true,
+      "games_ratio_basis": "全館ベース(セグメント別未対応)",
+      "segments": {
+        "2F全体": {
+          "peak_rank": "3",
+          "rows": [
+            {
+              "rank": "1",
+              "residual": -336.2,
+              "mean_games": 3537.8,
+              "games_ratio": 1.061,
+              "win_rate": 0.364,
+              "n": 60
+            },
+            {
+              "rank": "2",
+              "residual": 178.5,
+              "mean_games": 3156.9,
+              "games_ratio": 0.947,
+              "win_rate": 0.326,
+              "n": 53
+            },
+            {
+              "rank": "3",
+              "residual": 213.9,
+              "mean_games": 2866.3,
+              "games_ratio": 0.86,
+              "win_rate": 0.311,
+              "n": 40
+            },
+            {
+              "rank": "4",
+              "residual": -24.8,
+              "mean_games": 3632.3,
+              "games_ratio": 1.089,
+              "win_rate": 0.346,
+              "n": 36
+            },
+            {
+              "rank": "5",
+              "residual": 181.2,
+              "mean_games": 3766.7,
+              "games_ratio": 1.13,
+              "win_rate": 0.343,
+              "n": 27
+            },
+            {
+              "rank": "6",
+              "residual": -284.6,
+              "mean_games": 3147.2,
+              "games_ratio": 0.944,
+              "win_rate": 0.32,
+              "n": 26
+            }
+          ]
+        },
+        "3F全体": {
+          "peak_rank": "4",
+          "rows": [
+            {
+              "rank": "1",
+              "residual": 45.0,
+              "mean_games": 3537.8,
+              "games_ratio": 1.061,
+              "win_rate": 0.364,
+              "n": 80
+            },
+            {
+              "rank": "2",
+              "residual": -21.2,
+              "mean_games": 3156.9,
+              "games_ratio": 0.947,
+              "win_rate": 0.326,
+              "n": 79
+            },
+            {
+              "rank": "3",
+              "residual": -169.4,
+              "mean_games": 2866.3,
+              "games_ratio": 0.86,
+              "win_rate": 0.311,
+              "n": 62
+            },
+            {
+              "rank": "4",
+              "residual": 131.8,
+              "mean_games": 3632.3,
+              "games_ratio": 1.089,
+              "win_rate": 0.346,
+              "n": 45
+            },
+            {
+              "rank": "5",
+              "residual": -32.0,
+              "mean_games": 3766.7,
+              "games_ratio": 1.13,
+              "win_rate": 0.343,
+              "n": 39
+            },
+            {
+              "rank": "6",
+              "residual": -8.5,
+              "mean_games": 3147.2,
+              "games_ratio": 0.944,
+              "win_rate": 0.32,
+              "n": 24
+            }
+          ]
+        },
+        "AT@2F": {
+          "peak_rank": "3",
+          "rows": [
+            {
+              "rank": "1",
+              "residual": -336.2,
+              "mean_games": 3537.8,
+              "games_ratio": 1.061,
+              "win_rate": 0.364,
+              "n": 60
+            },
+            {
+              "rank": "2",
+              "residual": 178.5,
+              "mean_games": 3156.9,
+              "games_ratio": 0.947,
+              "win_rate": 0.326,
+              "n": 53
+            },
+            {
+              "rank": "3",
+              "residual": 213.9,
+              "mean_games": 2866.3,
+              "games_ratio": 0.86,
+              "win_rate": 0.311,
+              "n": 40
+            },
+            {
+              "rank": "4",
+              "residual": -24.8,
+              "mean_games": 3632.3,
+              "games_ratio": 1.089,
+              "win_rate": 0.346,
+              "n": 36
+            },
+            {
+              "rank": "5",
+              "residual": 181.2,
+              "mean_games": 3766.7,
+              "games_ratio": 1.13,
+              "win_rate": 0.343,
+              "n": 27
+            },
+            {
+              "rank": "6",
+              "residual": -284.6,
+              "mean_games": 3147.2,
+              "games_ratio": 0.944,
+              "win_rate": 0.32,
+              "n": 26
+            }
+          ]
+        },
+        "AT@3F": {
+          "peak_rank": "4",
+          "rows": [
+            {
+              "rank": "1",
+              "residual": -66.9,
+              "mean_games": 3537.8,
+              "games_ratio": 1.061,
+              "win_rate": 0.364,
+              "n": 44
+            },
+            {
+              "rank": "2",
+              "residual": 61.5,
+              "mean_games": 3156.9,
+              "games_ratio": 0.947,
+              "win_rate": 0.326,
+              "n": 43
+            },
+            {
+              "rank": "3",
+              "residual": -201.5,
+              "mean_games": 2866.3,
+              "games_ratio": 0.86,
+              "win_rate": 0.311,
+              "n": 33
+            },
+            {
+              "rank": "4",
+              "residual": 261.9,
+              "mean_games": 3632.3,
+              "games_ratio": 1.089,
+              "win_rate": 0.346,
+              "n": 28
+            },
+            {
+              "rank": "5",
+              "residual": -39.5,
+              "mean_games": 3766.7,
+              "games_ratio": 1.13,
+              "win_rate": 0.343,
+              "n": 28
+            },
+            {
+              "rank": "6",
+              "residual": -160.4,
+              "mean_games": 3147.2,
+              "games_ratio": 0.944,
+              "win_rate": 0.32,
+              "n": 15
+            }
+          ]
+        },
+        "AT等": {
+          "peak_rank": "2",
+          "rows": [
+            {
+              "rank": "1",
+              "residual": -222.3,
+              "mean_games": 3537.8,
+              "games_ratio": 1.061,
+              "win_rate": 0.364,
+              "n": 104
+            },
+            {
+              "rank": "2",
+              "residual": 126.1,
+              "mean_games": 3156.9,
+              "games_ratio": 0.947,
+              "win_rate": 0.326,
+              "n": 96
+            },
+            {
+              "rank": "3",
+              "residual": 26.2,
+              "mean_games": 2866.3,
+              "games_ratio": 0.86,
+              "win_rate": 0.311,
+              "n": 73
+            },
+            {
+              "rank": "4",
+              "residual": 100.6,
+              "mean_games": 3632.3,
+              "games_ratio": 1.089,
+              "win_rate": 0.346,
+              "n": 64
+            },
+            {
+              "rank": "5",
+              "residual": 68.8,
+              "mean_games": 3766.7,
+              "games_ratio": 1.13,
+              "win_rate": 0.343,
+              "n": 55
+            },
+            {
+              "rank": "6",
+              "residual": -239.2,
+              "mean_games": 3147.2,
+              "games_ratio": 0.944,
+              "win_rate": 0.32,
+              "n": 41
+            }
+          ]
+        },
+        "ノーマル": {
+          "peak_rank": "1",
+          "rows": [
+            {
+              "rank": "1",
+              "residual": 181.7,
+              "mean_games": 3537.8,
+              "games_ratio": 1.061,
+              "win_rate": 0.364,
+              "n": 36
+            },
+            {
+              "rank": "2",
+              "residual": -120.0,
+              "mean_games": 3156.9,
+              "games_ratio": 0.947,
+              "win_rate": 0.326,
+              "n": 36
+            },
+            {
+              "rank": "3",
+              "residual": -132.9,
+              "mean_games": 2866.3,
+              "games_ratio": 0.86,
+              "win_rate": 0.311,
+              "n": 29
+            },
+            {
+              "rank": "4",
+              "residual": -82.4,
+              "mean_games": 3632.3,
+              "games_ratio": 1.089,
+              "win_rate": 0.346,
+              "n": 17
+            }
+          ]
+        },
+        "全館": {
+          "peak_rank": "7",
+          "rows": [
+            {
+              "rank": "1",
+              "residual": -118.4,
+              "mean_games": 3537.8,
+              "games_ratio": 1.061,
+              "win_rate": 0.364,
+              "n": 140
+            },
+            {
+              "rank": "2",
+              "residual": 59.0,
+              "mean_games": 3156.9,
+              "games_ratio": 0.947,
+              "win_rate": 0.326,
+              "n": 132
+            },
+            {
+              "rank": "3",
+              "residual": -19.1,
+              "mean_games": 2866.3,
+              "games_ratio": 0.86,
+              "win_rate": 0.311,
+              "n": 102
+            },
+            {
+              "rank": "4",
+              "residual": 62.2,
+              "mean_games": 3632.3,
+              "games_ratio": 1.089,
+              "win_rate": 0.346,
+              "n": 81
+            },
+            {
+              "rank": "5",
+              "residual": 55.2,
+              "mean_games": 3766.7,
+              "games_ratio": 1.13,
+              "win_rate": 0.343,
+              "n": 66
+            },
+            {
+              "rank": "6",
+              "residual": -152.1,
+              "mean_games": 3147.2,
+              "games_ratio": 0.944,
+              "win_rate": 0.32,
+              "n": 50
+            },
+            {
+              "rank": "7",
+              "residual": 689.4,
+              "mean_games": 3282.5,
+              "games_ratio": 0.985,
+              "win_rate": 0.571,
+              "n": 14
+            }
+          ]
+        }
+      }
+    },
+    "last_digit": {
+      "rows": [
+        {
+          "digit": "0",
+          "mean_diff": -256.0,
+          "mean_games": 3201.6,
+          "games_ratio": 0.96,
+          "win_rate": 0.3,
+          "n": 60,
+          "n_zorome": 7
+        },
+        {
+          "digit": "1",
+          "mean_diff": 321.6,
+          "mean_games": 3569.8,
+          "games_ratio": 1.071,
+          "win_rate": 0.424,
+          "n": 59,
+          "n_zorome": 8
+        },
+        {
+          "digit": "2",
+          "mean_diff": -34.4,
+          "mean_games": 3169.7,
+          "games_ratio": 0.951,
+          "win_rate": 0.271,
+          "n": 59,
+          "n_zorome": 7
+        },
+        {
+          "digit": "3",
+          "mean_diff": -78.0,
+          "mean_games": 2908.4,
+          "games_ratio": 0.872,
+          "win_rate": 0.322,
+          "n": 59,
+          "n_zorome": 7
+        },
+        {
+          "digit": "4",
+          "mean_diff": -52.9,
+          "mean_games": 3283.8,
+          "games_ratio": 0.985,
+          "win_rate": 0.339,
+          "n": 59,
+          "n_zorome": 7
+        },
+        {
+          "digit": "5",
+          "mean_diff": 206.1,
+          "mean_games": 3178.6,
+          "games_ratio": 0.953,
+          "win_rate": 0.458,
+          "n": 59,
+          "n_zorome": 7
+        },
+        {
+          "digit": "6",
+          "mean_diff": 89.9,
+          "mean_games": 3606.7,
+          "games_ratio": 1.082,
+          "win_rate": 0.39,
+          "n": 59,
+          "n_zorome": 5
+        },
+        {
+          "digit": "7",
+          "mean_diff": 161.0,
+          "mean_games": 3319.9,
+          "games_ratio": 0.996,
+          "win_rate": 0.373,
+          "n": 59,
+          "n_zorome": 4
+        },
+        {
+          "digit": "8",
+          "mean_diff": -406.9,
+          "mean_games": 3630.6,
+          "games_ratio": 1.089,
+          "win_rate": 0.293,
+          "n": 58,
+          "n_zorome": 4
+        },
+        {
+          "digit": "9",
+          "mean_diff": -184.9,
+          "mean_games": 3487.3,
+          "games_ratio": 1.046,
+          "win_rate": 0.25,
+          "n": 56,
+          "n_zorome": 3
+        }
+      ],
+      "decoy_warning": "二値flag台数だけで順位付けしない。ホールは本命末尾を隠すため別末尾に少数の高設定を混ぜる撒き餌のリスクがある（フェイク末尾）。"
+    },
+    "machine_count": {
+      "rows": [
+        {
+          "count": 1,
+          "mean_diff": 71.3,
+          "mean_games": 3021.9,
+          "games_ratio": 0.906,
+          "win_rate": 0.327,
+          "n": 55
+        },
+        {
+          "count": 2,
+          "mean_diff": -134.1,
+          "mean_games": 2702.8,
+          "games_ratio": 0.811,
+          "win_rate": 0.393,
+          "n": 28
+        },
+        {
+          "count": 3,
+          "mean_diff": 1252.4,
+          "mean_games": 3647.5,
+          "games_ratio": 1.094,
+          "win_rate": 0.583,
+          "n": 24
+        },
+        {
+          "count": 4,
+          "mean_diff": 33.4,
+          "mean_games": 2555.7,
+          "games_ratio": 0.767,
+          "win_rate": 0.385,
+          "n": 52
+        },
+        {
+          "count": 5,
+          "mean_diff": -361.6,
+          "mean_games": 4277.9,
+          "games_ratio": 1.283,
+          "win_rate": 0.333,
+          "n": 15
+        },
+        {
+          "count": 6,
+          "mean_diff": -147.3,
+          "mean_games": 2972.4,
+          "games_ratio": 0.892,
+          "win_rate": 0.3,
+          "n": 60
+        },
+        {
+          "count": 7,
+          "mean_diff": 91.0,
+          "mean_games": 3159.4,
+          "games_ratio": 0.948,
+          "win_rate": 0.238,
+          "n": 21
+        },
+        {
+          "count": 8,
+          "mean_diff": -43.3,
+          "mean_games": 2882.5,
+          "games_ratio": 0.865,
+          "win_rate": 0.375,
+          "n": 24
+        },
+        {
+          "count": 9,
+          "mean_diff": -364.8,
+          "mean_games": 4371.9,
+          "games_ratio": 1.311,
+          "win_rate": 0.333,
+          "n": 18
+        },
+        {
+          "count": 10,
+          "mean_diff": 314.6,
+          "mean_games": 3456.0,
+          "games_ratio": 1.037,
+          "win_rate": 0.4,
+          "n": 10
+        },
+        {
+          "count": 11,
+          "mean_diff": 1649.7,
+          "mean_games": 3008.4,
+          "games_ratio": 0.902,
+          "win_rate": 0.636,
+          "n": 11
+        },
+        {
+          "count": 12,
+          "mean_diff": -2295.3,
+          "mean_games": 4363.0,
+          "games_ratio": 1.309,
+          "win_rate": 0.083,
+          "n": 24
+        },
+        {
+          "count": 13,
+          "mean_diff": 53.5,
+          "mean_games": 3489.0,
+          "games_ratio": 1.046,
+          "win_rate": 0.346,
+          "n": 26
+        },
+        {
+          "count": 14,
+          "mean_diff": -275.1,
+          "mean_games": 3058.4,
+          "games_ratio": 0.917,
+          "win_rate": 0.214,
+          "n": 14
+        },
+        {
+          "count": 18,
+          "mean_diff": -153.1,
+          "mean_games": 4036.6,
+          "games_ratio": 1.211,
+          "win_rate": 0.333,
+          "n": 36
+        },
+        {
+          "count": 20,
+          "mean_diff": -447.1,
+          "mean_games": 4668.5,
+          "games_ratio": 1.4,
+          "win_rate": 0.25,
+          "n": 20
+        },
+        {
+          "count": 22,
+          "mean_diff": 586.8,
+          "mean_games": 2421.6,
+          "games_ratio": 0.726,
+          "win_rate": 0.364,
+          "n": 22
+        },
+        {
+          "count": 25,
+          "mean_diff": -58.8,
+          "mean_games": 2856.5,
+          "games_ratio": 0.857,
+          "win_rate": 0.32,
+          "n": 25
+        },
+        {
+          "count": 36,
+          "mean_diff": 534.8,
+          "mean_games": 5908.3,
+          "games_ratio": 1.772,
+          "win_rate": 0.472,
+          "n": 36
+        },
+        {
+          "count": 66,
+          "mean_diff": -77.7,
+          "mean_games": 2365.4,
+          "games_ratio": 0.709,
+          "win_rate": 0.303,
+          "n": 66
+        }
+      ]
+    },
+    "row": {
+      "applicable": true,
+      "columns": [
+        {
+          "section": "2004-2007",
+          "n": 4,
+          "mean_diff": 1988.8,
+          "mean_games": 6540.5,
+          "games_ratio": 1.962,
+          "win_rate": 0.5,
+          "top_single_ratio": 5.44,
+          "first_machine_number": 2004
+        },
+        {
+          "section": "1017-1026",
+          "n": 10,
+          "mean_diff": 1719.3,
+          "mean_games": 6031.5,
+          "games_ratio": 1.809,
+          "win_rate": 0.7,
+          "top_single_ratio": 5.54,
+          "first_machine_number": 1017
+        },
+        {
+          "section": "3155-3165",
+          "n": 11,
+          "mean_diff": 1649.7,
+          "mean_games": 3008.4,
+          "games_ratio": 0.902,
+          "win_rate": 0.636,
+          "top_single_ratio": 6.87,
+          "first_machine_number": 3155
+        },
+        {
+          "section": "2126-2128",
+          "n": 3,
+          "mean_diff": 1492.3,
+          "mean_games": 4350.7,
+          "games_ratio": 1.305,
+          "win_rate": 0.667,
+          "top_single_ratio": 3.35,
+          "first_machine_number": 2126
+        },
+        {
+          "section": "2058-2070",
+          "n": 13,
+          "mean_diff": 1234.7,
+          "mean_games": 5350.0,
+          "games_ratio": 1.605,
+          "win_rate": 0.538,
+          "top_single_ratio": 6.52,
+          "first_machine_number": 2058
+        },
+        {
+          "section": "2045-2057",
+          "n": 13,
+          "mean_diff": 1051.5,
+          "mean_games": 3881.9,
+          "games_ratio": 1.164,
+          "win_rate": 0.538,
+          "top_single_ratio": 7.06,
+          "first_machine_number": 2045
+        },
+        {
+          "section": "3133-3143",
+          "n": 11,
+          "mean_diff": 1043.5,
+          "mean_games": 3681.5,
+          "games_ratio": 1.104,
+          "win_rate": 0.636,
+          "top_single_ratio": 4.43,
+          "first_machine_number": 3133
+        },
+        {
+          "section": "2234-2242",
+          "n": 9,
+          "mean_diff": 1016.0,
+          "mean_games": 4235.6,
+          "games_ratio": 1.27,
+          "win_rate": 0.444,
+          "top_single_ratio": 6.89,
+          "first_machine_number": 2234
+        },
+        {
+          "section": "2008-2020",
+          "n": 13,
+          "mean_diff": 960.1,
+          "mean_games": 3244.7,
+          "games_ratio": 0.973,
+          "win_rate": 0.385,
+          "top_single_ratio": 8.63,
+          "first_machine_number": 2008
+        },
+        {
+          "section": "3256-3259",
+          "n": 4,
+          "mean_diff": 893.2,
+          "mean_games": 4928.0,
+          "games_ratio": 1.478,
+          "win_rate": 0.5,
+          "top_single_ratio": 4.37,
+          "first_machine_number": 3256
+        }
+      ],
+      "note": "「列」はmachine_layout_history.sectionの島単位。角番（島内の順位）・並び（島内の連番サブブロック）とは異なり島全体を1塊として見る。top_single_ratioが1に近いほど列全体型（蒲田7曜日知見の月）、大きいほど列1台型（同・金）に近い。"
+    },
+    "rb_settings": {
+      "coverage_pct": 0.378,
+      "machines": [
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1191,
+          "category": "ノーマル",
+          "games": 7448,
+          "bb": 32,
+          "rb": 42,
+          "diff": 3191,
+          "win": true,
+          "posterior": {
+            "1": 0.0,
+            "2": 0.0001,
+            "3": 0.0057,
+            "4": 0.0171,
+            "5": 0.477,
+            "6": 0.5
+          },
+          "best_setting": "6",
+          "best_prob": 0.5,
+          "high_prob": 0.9771,
+          "below_min_games": false
+        },
+        {
+          "name": "アレックス ブライト",
+          "number": 3139,
+          "category": "BT",
+          "games": 7414,
+          "bb": 33,
+          "rb": 27,
+          "diff": 3953,
+          "win": true,
+          "posterior": {
+            "1": 0.0433,
+            "2": 0.0774,
+            "5": 0.2347,
+            "6": 0.6445
+          },
+          "best_setting": "6",
+          "best_prob": 0.6445,
+          "high_prob": 0.8792,
+          "below_min_games": false
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1162,
+          "category": "ノーマル",
+          "games": 6084,
+          "bb": 28,
+          "rb": 30,
+          "diff": 2334,
+          "win": true,
+          "posterior": {
+            "1": 0.0088,
+            "2": 0.0194,
+            "3": 0.0491,
+            "4": 0.1635,
+            "5": 0.3069,
+            "6": 0.4523
+          },
+          "best_setting": "6",
+          "best_prob": 0.4523,
+          "high_prob": 0.7591,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1108,
+          "category": "ノーマル",
+          "games": 5763,
+          "bb": 19,
+          "rb": 24,
+          "diff": -95,
+          "win": false,
+          "posterior": {
+            "1": 0.0109,
+            "2": 0.0283,
+            "3": 0.1316,
+            "4": 0.1591,
+            "5": 0.344,
+            "6": 0.3261
+          },
+          "best_setting": "5",
+          "best_prob": 0.344,
+          "high_prob": 0.6701,
+          "below_min_games": false
+        },
+        {
+          "name": "マッピー",
+          "number": 3197,
+          "category": "A+AT",
+          "games": 7192,
+          "bb": 27,
+          "rb": 26,
+          "diff": 667,
+          "win": true,
+          "posterior": {
+            "1": 0.1509,
+            "2": 0.1953,
+            "5": 0.3013,
+            "6": 0.3525
+          },
+          "best_setting": "6",
+          "best_prob": 0.3525,
+          "high_prob": 0.6538,
+          "below_min_games": false
+        },
+        {
+          "name": "ディスクアップ ULTRAREMIX",
+          "number": 2255,
+          "category": "A+AT",
+          "games": 4316,
+          "bb": 13,
+          "rb": 13,
+          "diff": 524,
+          "win": true,
+          "posterior": {
+            "1": 0.1703,
+            "2": 0.1944,
+            "5": 0.3093,
+            "6": 0.3259
+          },
+          "best_setting": "6",
+          "best_prob": 0.3259,
+          "high_prob": 0.6352,
+          "below_min_games": false
+        },
+        {
+          "name": "アレックス ブライト",
+          "number": 3140,
+          "category": "BT",
+          "games": 6776,
+          "bb": 24,
+          "rb": 20,
+          "diff": 905,
+          "win": true,
+          "posterior": {
+            "1": 0.1779,
+            "2": 0.2186,
+            "5": 0.3004,
+            "6": 0.3031
+          },
+          "best_setting": "6",
+          "best_prob": 0.3031,
+          "high_prob": 0.6035,
+          "below_min_games": false
+        },
+        {
+          "name": "タコスロ",
+          "number": 3151,
+          "category": "BT",
+          "games": 5153,
+          "bb": 13,
+          "rb": 20,
+          "diff": -476,
+          "win": false,
+          "posterior": {
+            "1": 0.1967,
+            "2": 0.2348,
+            "5": 0.2882,
+            "6": 0.2803
+          },
+          "best_setting": "5",
+          "best_prob": 0.2882,
+          "high_prob": 0.5685,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1134,
+          "category": "ノーマル",
+          "games": 4774,
+          "bb": 15,
+          "rb": 19,
+          "diff": -238,
+          "win": false,
+          "posterior": {
+            "1": 0.0279,
+            "2": 0.056,
+            "3": 0.1693,
+            "4": 0.1841,
+            "5": 0.2892,
+            "6": 0.2735
+          },
+          "best_setting": "5",
+          "best_prob": 0.2892,
+          "high_prob": 0.5627,
+          "below_min_games": false
+        },
+        {
+          "name": "タコスロ",
+          "number": 3150,
+          "category": "BT",
+          "games": 5227,
+          "bb": 19,
+          "rb": 17,
+          "diff": 2429,
+          "win": true,
+          "posterior": {
+            "1": 0.206,
+            "2": 0.2367,
+            "5": 0.2698,
+            "6": 0.2874
+          },
+          "best_setting": "6",
+          "best_prob": 0.2874,
+          "high_prob": 0.5573,
+          "below_min_games": false
+        },
+        {
+          "name": "新ハナビ",
+          "number": 3190,
+          "category": "ノーマル",
+          "games": 3367,
+          "bb": 15,
+          "rb": 11,
+          "diff": 1048,
+          "win": true,
+          "posterior": {
+            "1": 0.2024,
+            "2": 0.2416,
+            "5": 0.2771,
+            "6": 0.2788
+          },
+          "best_setting": "6",
+          "best_prob": 0.2788,
+          "high_prob": 0.556,
+          "below_min_games": false
+        },
+        {
+          "name": "バーサスリヴァイズ",
+          "number": 3201,
+          "category": "ノーマル",
+          "games": 6364,
+          "bb": 22,
+          "rb": 21,
+          "diff": 858,
+          "win": true,
+          "posterior": {
+            "1": 0.1918,
+            "2": 0.2579,
+            "5": 0.2819,
+            "6": 0.2684
+          },
+          "best_setting": "5",
+          "best_prob": 0.2819,
+          "high_prob": 0.5503,
+          "below_min_games": false
+        },
+        {
+          "name": "翔べ！ハーレムエース",
+          "number": 3210,
+          "category": "BT",
+          "games": 2171,
+          "bb": 7,
+          "rb": 5,
+          "diff": 191,
+          "win": true,
+          "posterior": {
+            "1": 0.2133,
+            "2": 0.2446,
+            "5": 0.2948,
+            "6": 0.2473
+          },
+          "best_setting": "5",
+          "best_prob": 0.2948,
+          "high_prob": 0.5421,
+          "below_min_games": false
+        },
+        {
+          "name": "スマスロ ハナビ",
+          "number": 3144,
+          "category": "A+AT",
+          "games": 4974,
+          "bb": 20,
+          "rb": 15,
+          "diff": 905,
+          "win": true,
+          "posterior": {
+            "1": 0.2039,
+            "2": 0.2565,
+            "5": 0.2817,
+            "6": 0.2579
+          },
+          "best_setting": "5",
+          "best_prob": 0.2817,
+          "high_prob": 0.5396,
+          "below_min_games": false
+        },
+        {
+          "name": "ダンジョンに出会いを求めるのは間違っているだろうか2",
+          "number": 3265,
+          "category": "A+AT",
+          "games": 3327,
+          "bb": 20,
+          "rb": 0,
+          "diff": -428,
+          "win": false,
+          "posterior": {
+            "1": 0.0765,
+            "2": 0.0991,
+            "3": 0.1243,
+            "4": 0.1851,
+            "5": 0.2341,
+            "6": 0.2809
+          },
+          "best_setting": "6",
+          "best_prob": 0.2809,
+          "high_prob": 0.5149,
+          "below_min_games": false
+        },
+        {
+          "name": "新ハナビ",
+          "number": 3191,
+          "category": "ノーマル",
+          "games": 6440,
+          "bb": 22,
+          "rb": 22,
+          "diff": 286,
+          "win": true,
+          "posterior": {
+            "1": 0.2213,
+            "2": 0.2664,
+            "5": 0.2703,
+            "6": 0.2421
+          },
+          "best_setting": "5",
+          "best_prob": 0.2703,
+          "high_prob": 0.5124,
+          "below_min_games": false
+        },
+        {
+          "name": "ケロット5",
+          "number": 3214,
+          "category": "BT",
+          "games": 2924,
+          "bb": 16,
+          "rb": 12,
+          "diff": 1096,
+          "win": true,
+          "posterior": {
+            "1": 0.0947,
+            "2": 0.1065,
+            "3": 0.1286,
+            "4": 0.1826,
+            "5": 0.2213,
+            "6": 0.2663
+          },
+          "best_setting": "6",
+          "best_prob": 0.2663,
+          "high_prob": 0.4876,
+          "below_min_games": false
+        },
+        {
+          "name": "アレックス ブライト",
+          "number": 3141,
+          "category": "BT",
+          "games": 7460,
+          "bb": 37,
+          "rb": 17,
+          "diff": 4619,
+          "win": true,
+          "posterior": {
+            "1": 0.231,
+            "2": 0.282,
+            "5": 0.3042,
+            "6": 0.1828
+          },
+          "best_setting": "5",
+          "best_prob": 0.3042,
+          "high_prob": 0.487,
+          "below_min_games": false
+        },
+        {
+          "name": "タコスロ",
+          "number": 3152,
+          "category": "BT",
+          "games": 5988,
+          "bb": 21,
+          "rb": 17,
+          "diff": 1429,
+          "win": true,
+          "posterior": {
+            "1": 0.2548,
+            "2": 0.2619,
+            "5": 0.2476,
+            "6": 0.2357
+          },
+          "best_setting": "2",
+          "best_prob": 0.2619,
+          "high_prob": 0.4833,
+          "below_min_games": false
+        },
+        {
+          "name": "SHAKE BONUS TRIGGER",
+          "number": 3207,
+          "category": "BT",
+          "games": 4258,
+          "bb": 13,
+          "rb": 12,
+          "diff": 96,
+          "win": true,
+          "posterior": {
+            "1": 0.2345,
+            "2": 0.2839,
+            "5": 0.256,
+            "6": 0.2255
+          },
+          "best_setting": "2",
+          "best_prob": 0.2839,
+          "high_prob": 0.4815,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1106,
+          "category": "ノーマル",
+          "games": 2201,
+          "bb": 7,
+          "rb": 9,
+          "diff": -48,
+          "win": false,
+          "posterior": {
+            "1": 0.0708,
+            "2": 0.1,
+            "3": 0.1743,
+            "4": 0.1839,
+            "5": 0.2384,
+            "6": 0.2326
+          },
+          "best_setting": "5",
+          "best_prob": 0.2384,
+          "high_prob": 0.471,
+          "below_min_games": false
+        },
+        {
+          "name": "ディスクアップ ULTRAREMIX",
+          "number": 2256,
+          "category": "A+AT",
+          "games": 3084,
+          "bb": 11,
+          "rb": 7,
+          "diff": 429,
+          "win": true,
+          "posterior": {
+            "1": 0.2634,
+            "2": 0.2705,
+            "5": 0.266,
+            "6": 0.2001
+          },
+          "best_setting": "2",
+          "best_prob": 0.2705,
+          "high_prob": 0.4661,
+          "below_min_games": false
+        },
+        {
+          "name": "バーサスリヴァイズ",
+          "number": 3200,
+          "category": "ノーマル",
+          "games": 2907,
+          "bb": 11,
+          "rb": 7,
+          "diff": 667,
+          "win": true,
+          "posterior": {
+            "1": 0.291,
+            "2": 0.2685,
+            "5": 0.2437,
+            "6": 0.1968
+          },
+          "best_setting": "1",
+          "best_prob": 0.291,
+          "high_prob": 0.4405,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1177,
+          "category": "ノーマル",
+          "games": 3014,
+          "bb": 11,
+          "rb": 11,
+          "diff": -48,
+          "win": false,
+          "posterior": {
+            "1": 0.0776,
+            "2": 0.1118,
+            "3": 0.1861,
+            "4": 0.1988,
+            "5": 0.214,
+            "6": 0.2116
+          },
+          "best_setting": "5",
+          "best_prob": 0.214,
+          "high_prob": 0.4256,
+          "below_min_games": false
+        },
+        {
+          "name": "バーサスリヴァイズ",
+          "number": 3198,
+          "category": "ノーマル",
+          "games": 2368,
+          "bb": 9,
+          "rb": 5,
+          "diff": 429,
+          "win": true,
+          "posterior": {
+            "1": 0.306,
+            "2": 0.2687,
+            "5": 0.2375,
+            "6": 0.1878
+          },
+          "best_setting": "1",
+          "best_prob": 0.306,
+          "high_prob": 0.4252,
+          "below_min_games": false
+        },
+        {
+          "name": "ディスクアップ ULTRAREMIX",
+          "number": 2257,
+          "category": "A+AT",
+          "games": 2378,
+          "bb": 7,
+          "rb": 5,
+          "diff": -476,
+          "win": false,
+          "posterior": {
+            "1": 0.2898,
+            "2": 0.2871,
+            "5": 0.2494,
+            "6": 0.1737
+          },
+          "best_setting": "1",
+          "best_prob": 0.2898,
+          "high_prob": 0.4231,
+          "below_min_games": false
+        },
+        {
+          "name": "バーサスリヴァイズ",
+          "number": 3199,
+          "category": "ノーマル",
+          "games": 2812,
+          "bb": 6,
+          "rb": 8,
+          "diff": -809,
+          "win": false,
+          "posterior": {
+            "1": 0.3062,
+            "2": 0.2805,
+            "5": 0.2363,
+            "6": 0.177
+          },
+          "best_setting": "1",
+          "best_prob": 0.3062,
+          "high_prob": 0.4133,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1214,
+          "category": "ノーマル",
+          "games": 4249,
+          "bb": 18,
+          "rb": 15,
+          "diff": 858,
+          "win": true,
+          "posterior": {
+            "1": 0.0817,
+            "2": 0.1083,
+            "3": 0.174,
+            "4": 0.231,
+            "5": 0.2374,
+            "6": 0.1676
+          },
+          "best_setting": "5",
+          "best_prob": 0.2374,
+          "high_prob": 0.405,
+          "below_min_games": false
+        },
+        {
+          "name": "うみねこのなく頃に2",
+          "number": 2243,
+          "category": "A+AT",
+          "games": 6088,
+          "bb": 25,
+          "rb": 12,
+          "diff": 3096,
+          "win": true,
+          "posterior": {
+            "1": 0.1123,
+            "2": 0.1366,
+            "3": 0.1636,
+            "4": 0.1869,
+            "5": 0.197,
+            "6": 0.2035
+          },
+          "best_setting": "6",
+          "best_prob": 0.2035,
+          "high_prob": 0.4005,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1101,
+          "category": "ノーマル",
+          "games": 2166,
+          "bb": 6,
+          "rb": 8,
+          "diff": -285,
+          "win": false,
+          "posterior": {
+            "1": 0.1014,
+            "2": 0.1298,
+            "3": 0.1906,
+            "4": 0.1858,
+            "5": 0.1999,
+            "6": 0.1925
+          },
+          "best_setting": "5",
+          "best_prob": 0.1999,
+          "high_prob": 0.3924,
+          "below_min_games": false
+        },
+        {
+          "name": "タコスロ",
+          "number": 3153,
+          "category": "BT",
+          "games": 3001,
+          "bb": 6,
+          "rb": 6,
+          "diff": -2000,
+          "win": false,
+          "posterior": {
+            "1": 0.3517,
+            "2": 0.2896,
+            "5": 0.2049,
+            "6": 0.1538
+          },
+          "best_setting": "1",
+          "best_prob": 0.3517,
+          "high_prob": 0.3587,
+          "below_min_games": false
+        },
+        {
+          "name": "少女☆歌劇 レヴュースタァライト ‐The SLOT‐",
+          "number": 2158,
+          "category": "A+AT",
+          "games": 2450,
+          "bb": 12,
+          "rb": 0,
+          "diff": -1762,
+          "win": false,
+          "posterior": {
+            "1": 0.2291,
+            "2": 0.2247,
+            "4": 0.1962,
+            "5": 0.1828,
+            "6": 0.1671
+          },
+          "best_setting": "1",
+          "best_prob": 0.2291,
+          "high_prob": 0.35,
+          "below_min_games": false
+        },
+        {
+          "name": "クランキークレスト",
+          "number": 3195,
+          "category": "ノーマル",
+          "games": 4503,
+          "bb": 15,
+          "rb": 10,
+          "diff": 143,
+          "win": true,
+          "posterior": {
+            "1": 0.353,
+            "2": 0.3031,
+            "5": 0.2122,
+            "6": 0.1317
+          },
+          "best_setting": "1",
+          "best_prob": 0.353,
+          "high_prob": 0.3439,
+          "below_min_games": false
+        },
+        {
+          "name": "スマスロ サンダーV",
+          "number": 3135,
+          "category": "BT",
+          "games": 2329,
+          "bb": 12,
+          "rb": 3,
+          "diff": 1191,
+          "win": true,
+          "posterior": {
+            "1": 0.3643,
+            "2": 0.2925,
+            "5": 0.1979,
+            "6": 0.1452
+          },
+          "best_setting": "1",
+          "best_prob": 0.3643,
+          "high_prob": 0.3432,
+          "below_min_games": false
+        },
+        {
+          "name": "不二子BT",
+          "number": 3143,
+          "category": "BT",
+          "games": 2992,
+          "bb": 24,
+          "rb": 10,
+          "diff": 619,
+          "win": true,
+          "posterior": {
+            "1": 0.2184,
+            "2": 0.2235,
+            "4": 0.2183,
+            "5": 0.1916,
+            "6": 0.1482
+          },
+          "best_setting": "2",
+          "best_prob": 0.2235,
+          "high_prob": 0.3398,
+          "below_min_games": false
+        },
+        {
+          "name": "スマスロ サンダーV",
+          "number": 3133,
+          "category": "BT",
+          "games": 7226,
+          "bb": 30,
+          "rb": 16,
+          "diff": 762,
+          "win": true,
+          "posterior": {
+            "1": 0.3519,
+            "2": 0.3164,
+            "5": 0.2063,
+            "6": 0.1254
+          },
+          "best_setting": "1",
+          "best_prob": 0.3519,
+          "high_prob": 0.3317,
+          "below_min_games": false
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1161,
+          "category": "ノーマル",
+          "games": 4904,
+          "bb": 14,
+          "rb": 19,
+          "diff": -714,
+          "win": false,
+          "posterior": {
+            "1": 0.1086,
+            "2": 0.1432,
+            "3": 0.19,
+            "4": 0.2291,
+            "5": 0.1968,
+            "6": 0.1322
+          },
+          "best_setting": "4",
+          "best_prob": 0.2291,
+          "high_prob": 0.329,
+          "below_min_games": false
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1164,
+          "category": "ノーマル",
+          "games": 3302,
+          "bb": 12,
+          "rb": 12,
+          "diff": -95,
+          "win": false,
+          "posterior": {
+            "1": 0.1389,
+            "2": 0.1608,
+            "3": 0.1839,
+            "4": 0.1937,
+            "5": 0.1754,
+            "6": 0.1472
+          },
+          "best_setting": "4",
+          "best_prob": 0.1937,
+          "high_prob": 0.3226,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1205,
+          "category": "ノーマル",
+          "games": 4097,
+          "bb": 18,
+          "rb": 13,
+          "diff": 1000,
+          "win": true,
+          "posterior": {
+            "1": 0.1236,
+            "2": 0.1492,
+            "3": 0.1947,
+            "4": 0.2125,
+            "5": 0.2022,
+            "6": 0.1179
+          },
+          "best_setting": "4",
+          "best_prob": 0.2125,
+          "high_prob": 0.3201,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1136,
+          "category": "ノーマル",
+          "games": 4053,
+          "bb": 14,
+          "rb": 13,
+          "diff": -48,
+          "win": false,
+          "posterior": {
+            "1": 0.112,
+            "2": 0.1524,
+            "3": 0.2157,
+            "4": 0.2089,
+            "5": 0.1576,
+            "6": 0.1533
+          },
+          "best_setting": "3",
+          "best_prob": 0.2157,
+          "high_prob": 0.311,
+          "below_min_games": false
+        },
+        {
+          "name": "A‐SLOT+ この素晴らしい世界に祝福を！",
+          "number": 3205,
+          "category": "A+AT",
+          "games": 2022,
+          "bb": 6,
+          "rb": 6,
+          "diff": -381,
+          "win": false,
+          "posterior": {
+            "1": 0.1726,
+            "2": 0.179,
+            "3": 0.1714,
+            "4": 0.1692,
+            "5": 0.1611,
+            "6": 0.1467
+          },
+          "best_setting": "2",
+          "best_prob": 0.179,
+          "high_prob": 0.3078,
+          "below_min_games": false
+        },
+        {
+          "name": "新ハナビ",
+          "number": 3188,
+          "category": "ノーマル",
+          "games": 2837,
+          "bb": 10,
+          "rb": 4,
+          "diff": -95,
+          "win": false,
+          "posterior": {
+            "1": 0.4054,
+            "2": 0.2924,
+            "5": 0.1915,
+            "6": 0.1107
+          },
+          "best_setting": "1",
+          "best_prob": 0.4054,
+          "high_prob": 0.3022,
+          "below_min_games": false
+        },
+        {
+          "name": "スマスロ ハナビ",
+          "number": 3147,
+          "category": "A+AT",
+          "games": 5457,
+          "bb": 13,
+          "rb": 14,
+          "diff": -714,
+          "win": false,
+          "posterior": {
+            "1": 0.3755,
+            "2": 0.3234,
+            "5": 0.2034,
+            "6": 0.0977
+          },
+          "best_setting": "1",
+          "best_prob": 0.3755,
+          "high_prob": 0.3011,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1111,
+          "category": "ノーマル",
+          "games": 2561,
+          "bb": 8,
+          "rb": 8,
+          "diff": -238,
+          "win": false,
+          "posterior": {
+            "1": 0.1432,
+            "2": 0.1686,
+            "3": 0.2017,
+            "4": 0.1889,
+            "5": 0.1511,
+            "6": 0.1465
+          },
+          "best_setting": "3",
+          "best_prob": 0.2017,
+          "high_prob": 0.2976,
+          "below_min_games": false
+        },
+        {
+          "name": "スマスロ サンダーV",
+          "number": 3137,
+          "category": "BT",
+          "games": 3805,
+          "bb": 17,
+          "rb": 6,
+          "diff": 667,
+          "win": true,
+          "posterior": {
+            "1": 0.4027,
+            "2": 0.3055,
+            "5": 0.1792,
+            "6": 0.1127
+          },
+          "best_setting": "1",
+          "best_prob": 0.4027,
+          "high_prob": 0.2919,
+          "below_min_games": false
+        },
+        {
+          "name": "ジャグラーガールズ",
+          "number": 1148,
+          "category": "ノーマル",
+          "games": 3729,
+          "bb": 12,
+          "rb": 13,
+          "diff": -190,
+          "win": false,
+          "posterior": {
+            "1": 0.1441,
+            "2": 0.1794,
+            "3": 0.1984,
+            "4": 0.1899,
+            "5": 0.1715,
+            "6": 0.1167
+          },
+          "best_setting": "3",
+          "best_prob": 0.1984,
+          "high_prob": 0.2882,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1173,
+          "category": "ノーマル",
+          "games": 2004,
+          "bb": 6,
+          "rb": 6,
+          "diff": -619,
+          "win": false,
+          "posterior": {
+            "1": 0.1614,
+            "2": 0.1783,
+            "3": 0.1952,
+            "4": 0.1812,
+            "5": 0.144,
+            "6": 0.14
+          },
+          "best_setting": "3",
+          "best_prob": 0.1952,
+          "high_prob": 0.284,
+          "below_min_games": false
+        },
+        {
+          "name": "タコスロ",
+          "number": 3154,
+          "category": "BT",
+          "games": 5219,
+          "bb": 17,
+          "rb": 8,
+          "diff": 238,
+          "win": true,
+          "posterior": {
+            "1": 0.4157,
+            "2": 0.3008,
+            "5": 0.1662,
+            "6": 0.1174
+          },
+          "best_setting": "1",
+          "best_prob": 0.4157,
+          "high_prob": 0.2836,
+          "below_min_games": false
+        },
+        {
+          "name": "クレアの秘宝伝 ～はじまりの扉と太陽の石～ ボーナストリガーver.",
+          "number": 3208,
+          "category": "BT",
+          "games": 3044,
+          "bb": 11,
+          "rb": 9,
+          "diff": 429,
+          "win": true,
+          "posterior": {
+            "1": 0.1713,
+            "2": 0.1767,
+            "3": 0.1859,
+            "4": 0.1893,
+            "5": 0.1737,
+            "6": 0.103
+          },
+          "best_setting": "4",
+          "best_prob": 0.1893,
+          "high_prob": 0.2767,
+          "below_min_games": false
+        },
+        {
+          "name": "うみねこのなく頃に2",
+          "number": 2246,
+          "category": "A+AT",
+          "games": 4495,
+          "bb": 11,
+          "rb": 11,
+          "diff": 953,
+          "win": true,
+          "posterior": {
+            "1": 0.2022,
+            "2": 0.1903,
+            "3": 0.1736,
+            "4": 0.1583,
+            "5": 0.1436,
+            "6": 0.132
+          },
+          "best_setting": "1",
+          "best_prob": 0.2022,
+          "high_prob": 0.2756,
+          "below_min_games": false
+        },
+        {
+          "name": "ジャグラーガールズ",
+          "number": 1147,
+          "category": "ノーマル",
+          "games": 2562,
+          "bb": 9,
+          "rb": 8,
+          "diff": 96,
+          "win": true,
+          "posterior": {
+            "1": 0.175,
+            "2": 0.1894,
+            "3": 0.1903,
+            "4": 0.1703,
+            "5": 0.1563,
+            "6": 0.1188
+          },
+          "best_setting": "3",
+          "best_prob": 0.1903,
+          "high_prob": 0.2751,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1196,
+          "category": "ノーマル",
+          "games": 6210,
+          "bb": 26,
+          "rb": 19,
+          "diff": 810,
+          "win": true,
+          "posterior": {
+            "1": 0.1015,
+            "2": 0.1577,
+            "3": 0.2257,
+            "4": 0.2471,
+            "5": 0.1321,
+            "6": 0.1359
+          },
+          "best_setting": "4",
+          "best_prob": 0.2471,
+          "high_prob": 0.268,
+          "below_min_games": false
+        },
+        {
+          "name": "ピンクパンサーSP",
+          "number": 3258,
+          "category": "A+AT",
+          "games": 4019,
+          "bb": 10,
+          "rb": 9,
+          "diff": -1047,
+          "win": false,
+          "posterior": {
+            "1": 0.2127,
+            "2": 0.1927,
+            "3": 0.1737,
+            "4": 0.153,
+            "5": 0.1432,
+            "6": 0.1248
+          },
+          "best_setting": "1",
+          "best_prob": 0.2127,
+          "high_prob": 0.268,
+          "below_min_games": false
+        },
+        {
+          "name": "ピンクパンサーSP",
+          "number": 3259,
+          "category": "A+AT",
+          "games": 5827,
+          "bb": 18,
+          "rb": 13,
+          "diff": -666,
+          "win": false,
+          "posterior": {
+            "1": 0.2101,
+            "2": 0.1926,
+            "3": 0.1754,
+            "4": 0.154,
+            "5": 0.1437,
+            "6": 0.1242
+          },
+          "best_setting": "1",
+          "best_prob": 0.2101,
+          "high_prob": 0.2679,
+          "below_min_games": false
+        },
+        {
+          "name": "キングハナハナ-30",
+          "number": 3166,
+          "category": "ノーマル",
+          "games": 2702,
+          "bb": 13,
+          "rb": 4,
+          "diff": 381,
+          "win": true,
+          "posterior": {
+            "1": 0.1864,
+            "2": 0.1915,
+            "3": 0.1863,
+            "4": 0.1697,
+            "5": 0.146,
+            "6": 0.12
+          },
+          "best_setting": "2",
+          "best_prob": 0.1915,
+          "high_prob": 0.2661,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1110,
+          "category": "ノーマル",
+          "games": 5295,
+          "bb": 22,
+          "rb": 16,
+          "diff": 715,
+          "win": true,
+          "posterior": {
+            "1": 0.1174,
+            "2": 0.1674,
+            "3": 0.2188,
+            "4": 0.2324,
+            "5": 0.1306,
+            "6": 0.1334
+          },
+          "best_setting": "4",
+          "best_prob": 0.2324,
+          "high_prob": 0.264,
+          "below_min_games": false
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3218,
+          "category": "A+AT",
+          "games": 2028,
+          "bb": 12,
+          "rb": 0,
+          "diff": 96,
+          "win": true,
+          "posterior": {
+            "1": 0.2011,
+            "2": 0.1964,
+            "3": 0.1803,
+            "4": 0.1614,
+            "5": 0.144,
+            "6": 0.1168
+          },
+          "best_setting": "1",
+          "best_prob": 0.2011,
+          "high_prob": 0.2608,
+          "below_min_games": false
+        },
+        {
+          "name": "ハッピージャグラーVIII",
+          "number": 1149,
+          "category": "ノーマル",
+          "games": 2255,
+          "bb": 7,
+          "rb": 7,
+          "diff": -381,
+          "win": false,
+          "posterior": {
+            "1": 0.1771,
+            "2": 0.1931,
+            "3": 0.1933,
+            "4": 0.1793,
+            "5": 0.1448,
+            "6": 0.1124
+          },
+          "best_setting": "3",
+          "best_prob": 0.1933,
+          "high_prob": 0.2572,
+          "below_min_games": false
+        },
+        {
+          "name": "キングハナハナ-30",
+          "number": 3171,
+          "category": "ノーマル",
+          "games": 6209,
+          "bb": 25,
+          "rb": 14,
+          "diff": 1048,
+          "win": true,
+          "posterior": {
+            "1": 0.1586,
+            "2": 0.1961,
+            "3": 0.2075,
+            "4": 0.1875,
+            "5": 0.1469,
+            "6": 0.1035
+          },
+          "best_setting": "3",
+          "best_prob": 0.2075,
+          "high_prob": 0.2504,
+          "below_min_games": false
+        },
+        {
+          "name": "A‐SLOT+ 異世界かるてっと",
+          "number": 3202,
+          "category": "BT",
+          "games": 2392,
+          "bb": 14,
+          "rb": 4,
+          "diff": -619,
+          "win": false,
+          "posterior": {
+            "1": 0.399,
+            "2": 0.3563,
+            "5": 0.1702,
+            "6": 0.0745
+          },
+          "best_setting": "1",
+          "best_prob": 0.399,
+          "high_prob": 0.2447,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1121,
+          "category": "ノーマル",
+          "games": 2933,
+          "bb": 13,
+          "rb": 8,
+          "diff": 619,
+          "win": true,
+          "posterior": {
+            "1": 0.1727,
+            "2": 0.1955,
+            "3": 0.1927,
+            "4": 0.1973,
+            "5": 0.1194,
+            "6": 0.1224
+          },
+          "best_setting": "4",
+          "best_prob": 0.1973,
+          "high_prob": 0.2417,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1212,
+          "category": "ノーマル",
+          "games": 6697,
+          "bb": 29,
+          "rb": 20,
+          "diff": 953,
+          "win": true,
+          "posterior": {
+            "1": 0.1415,
+            "2": 0.1777,
+            "3": 0.2297,
+            "4": 0.2159,
+            "5": 0.1765,
+            "6": 0.0587
+          },
+          "best_setting": "3",
+          "best_prob": 0.2297,
+          "high_prob": 0.2351,
+          "below_min_games": false
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1159,
+          "category": "ノーマル",
+          "games": 2067,
+          "bb": 6,
+          "rb": 6,
+          "diff": -809,
+          "win": false,
+          "posterior": {
+            "1": 0.2072,
+            "2": 0.2053,
+            "3": 0.1957,
+            "4": 0.1628,
+            "5": 0.1296,
+            "6": 0.0993
+          },
+          "best_setting": "1",
+          "best_prob": 0.2072,
+          "high_prob": 0.2289,
+          "below_min_games": false
+        },
+        {
+          "name": "コードギアス反逆のルルーシュ3 C.C.&Kallen ver.",
+          "number": 3266,
+          "category": "A+AT",
+          "games": 4299,
+          "bb": 10,
+          "rb": 14,
+          "diff": -48,
+          "win": false,
+          "posterior": {
+            "1": 0.1911,
+            "2": 0.2043,
+            "3": 0.2118,
+            "4": 0.1667,
+            "5": 0.1288,
+            "6": 0.0972
+          },
+          "best_setting": "3",
+          "best_prob": 0.2118,
+          "high_prob": 0.2261,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1170,
+          "category": "ノーマル",
+          "games": 4135,
+          "bb": 14,
+          "rb": 12,
+          "diff": -714,
+          "win": false,
+          "posterior": {
+            "1": 0.1623,
+            "2": 0.1961,
+            "3": 0.2202,
+            "4": 0.1979,
+            "5": 0.1136,
+            "6": 0.1099
+          },
+          "best_setting": "3",
+          "best_prob": 0.2202,
+          "high_prob": 0.2235,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1171,
+          "category": "ノーマル",
+          "games": 3069,
+          "bb": 14,
+          "rb": 8,
+          "diff": 619,
+          "win": true,
+          "posterior": {
+            "1": 0.1885,
+            "2": 0.208,
+            "3": 0.191,
+            "4": 0.1954,
+            "5": 0.1068,
+            "6": 0.1102
+          },
+          "best_setting": "2",
+          "best_prob": 0.208,
+          "high_prob": 0.217,
+          "below_min_games": false
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1163,
+          "category": "ノーマル",
+          "games": 3994,
+          "bb": 12,
+          "rb": 13,
+          "diff": -1047,
+          "win": false,
+          "posterior": {
+            "1": 0.1906,
+            "2": 0.2049,
+            "3": 0.2104,
+            "4": 0.1782,
+            "5": 0.1303,
+            "6": 0.0856
+          },
+          "best_setting": "3",
+          "best_prob": 0.2104,
+          "high_prob": 0.2159,
+          "below_min_games": false
+        },
+        {
+          "name": "ディスクアップ ULTRAREMIX",
+          "number": 2258,
+          "category": "A+AT",
+          "games": 3979,
+          "bb": 17,
+          "rb": 4,
+          "diff": 286,
+          "win": true,
+          "posterior": {
+            "1": 0.4173,
+            "2": 0.3683,
+            "5": 0.1617,
+            "6": 0.0527
+          },
+          "best_setting": "1",
+          "best_prob": 0.4173,
+          "high_prob": 0.2144,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1195,
+          "category": "ノーマル",
+          "games": 2411,
+          "bb": 10,
+          "rb": 6,
+          "diff": -95,
+          "win": false,
+          "posterior": {
+            "1": 0.2045,
+            "2": 0.2124,
+            "3": 0.1882,
+            "4": 0.1814,
+            "5": 0.1062,
+            "6": 0.1072
+          },
+          "best_setting": "2",
+          "best_prob": 0.2124,
+          "high_prob": 0.2134,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1130,
+          "category": "ノーマル",
+          "games": 4634,
+          "bb": 11,
+          "rb": 14,
+          "diff": -1333,
+          "win": false,
+          "posterior": {
+            "1": 0.1589,
+            "2": 0.1953,
+            "3": 0.2469,
+            "4": 0.186,
+            "5": 0.1123,
+            "6": 0.1006
+          },
+          "best_setting": "3",
+          "best_prob": 0.2469,
+          "high_prob": 0.2128,
+          "below_min_games": false
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3222,
+          "category": "A+AT",
+          "games": 2103,
+          "bb": 7,
+          "rb": 0,
+          "diff": -1285,
+          "win": false,
+          "posterior": {
+            "1": 0.2308,
+            "2": 0.2153,
+            "3": 0.1882,
+            "4": 0.1532,
+            "5": 0.1246,
+            "6": 0.0879
+          },
+          "best_setting": "1",
+          "best_prob": 0.2308,
+          "high_prob": 0.2125,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1208,
+          "category": "ノーマル",
+          "games": 6412,
+          "bb": 24,
+          "rb": 20,
+          "diff": 477,
+          "win": true,
+          "posterior": {
+            "1": 0.1435,
+            "2": 0.1822,
+            "3": 0.2461,
+            "4": 0.2197,
+            "5": 0.1563,
+            "6": 0.0522
+          },
+          "best_setting": "3",
+          "best_prob": 0.2461,
+          "high_prob": 0.2085,
+          "below_min_games": false
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3226,
+          "category": "A+AT",
+          "games": 3042,
+          "bb": 15,
+          "rb": 0,
+          "diff": -1000,
+          "win": false,
+          "posterior": {
+            "1": 0.2338,
+            "2": 0.2202,
+            "3": 0.1889,
+            "4": 0.1521,
+            "5": 0.1221,
+            "6": 0.083
+          },
+          "best_setting": "1",
+          "best_prob": 0.2338,
+          "high_prob": 0.205,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1123,
+          "category": "ノーマル",
+          "games": 2585,
+          "bb": 13,
+          "rb": 6,
+          "diff": 762,
+          "win": true,
+          "posterior": {
+            "1": 0.2163,
+            "2": 0.2224,
+            "3": 0.18,
+            "4": 0.1858,
+            "5": 0.0955,
+            "6": 0.1
+          },
+          "best_setting": "2",
+          "best_prob": 0.2224,
+          "high_prob": 0.1954,
+          "below_min_games": false
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3231,
+          "category": "A+AT",
+          "games": 5219,
+          "bb": 34,
+          "rb": 0,
+          "diff": 2238,
+          "win": true,
+          "posterior": {
+            "1": 0.2381,
+            "2": 0.2302,
+            "3": 0.1897,
+            "4": 0.1502,
+            "5": 0.1177,
+            "6": 0.0741
+          },
+          "best_setting": "1",
+          "best_prob": 0.2381,
+          "high_prob": 0.1918,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1182,
+          "category": "ノーマル",
+          "games": 5117,
+          "bb": 22,
+          "rb": 14,
+          "diff": 905,
+          "win": true,
+          "posterior": {
+            "1": 0.1743,
+            "2": 0.2153,
+            "3": 0.2117,
+            "4": 0.2151,
+            "5": 0.0903,
+            "6": 0.0933
+          },
+          "best_setting": "2",
+          "best_prob": 0.2153,
+          "high_prob": 0.1836,
+          "below_min_games": false
+        },
+        {
+          "name": "ファンキージャグラー2",
+          "number": 1142,
+          "category": "ノーマル",
+          "games": 2337,
+          "bb": 11,
+          "rb": 4,
+          "diff": 191,
+          "win": true,
+          "posterior": {
+            "1": 0.2483,
+            "2": 0.2342,
+            "3": 0.1924,
+            "4": 0.1416,
+            "5": 0.1145,
+            "6": 0.069
+          },
+          "best_setting": "1",
+          "best_prob": 0.2483,
+          "high_prob": 0.1834,
+          "below_min_games": false
+        },
+        {
+          "name": "キングハナハナ-30",
+          "number": 3168,
+          "category": "ノーマル",
+          "games": 3156,
+          "bb": 9,
+          "rb": 7,
+          "diff": -904,
+          "win": false,
+          "posterior": {
+            "1": 0.2511,
+            "2": 0.2276,
+            "3": 0.1914,
+            "4": 0.1469,
+            "5": 0.1071,
+            "6": 0.0758
+          },
+          "best_setting": "1",
+          "best_prob": 0.2511,
+          "high_prob": 0.1829,
+          "below_min_games": false
+        },
+        {
+          "name": "ディスクアップ ULTRAREMIX",
+          "number": 2252,
+          "category": "A+AT",
+          "games": 5877,
+          "bb": 22,
+          "rb": 8,
+          "diff": 1238,
+          "win": true,
+          "posterior": {
+            "1": 0.4375,
+            "2": 0.3811,
+            "5": 0.1466,
+            "6": 0.0348
+          },
+          "best_setting": "1",
+          "best_prob": 0.4375,
+          "high_prob": 0.1814,
+          "below_min_games": false
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3239,
+          "category": "A+AT",
+          "games": 4023,
+          "bb": 21,
+          "rb": 0,
+          "diff": -1047,
+          "win": false,
+          "posterior": {
+            "1": 0.249,
+            "2": 0.2323,
+            "3": 0.1915,
+            "4": 0.1467,
+            "5": 0.1117,
+            "6": 0.0689
+          },
+          "best_setting": "1",
+          "best_prob": 0.249,
+          "high_prob": 0.1806,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1116,
+          "category": "ノーマル",
+          "games": 4651,
+          "bb": 23,
+          "rb": 12,
+          "diff": 1286,
+          "win": true,
+          "posterior": {
+            "1": 0.1923,
+            "2": 0.2258,
+            "3": 0.1938,
+            "4": 0.2144,
+            "5": 0.0835,
+            "6": 0.0902
+          },
+          "best_setting": "2",
+          "best_prob": 0.2258,
+          "high_prob": 0.1737,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1202,
+          "category": "ノーマル",
+          "games": 3644,
+          "bb": 13,
+          "rb": 10,
+          "diff": -48,
+          "win": false,
+          "posterior": {
+            "1": 0.2177,
+            "2": 0.2281,
+            "3": 0.222,
+            "4": 0.1649,
+            "5": 0.118,
+            "6": 0.0494
+          },
+          "best_setting": "2",
+          "best_prob": 0.2281,
+          "high_prob": 0.1673,
+          "below_min_games": false
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3229,
+          "category": "A+AT",
+          "games": 4354,
+          "bb": 22,
+          "rb": 0,
+          "diff": -381,
+          "win": false,
+          "posterior": {
+            "1": 0.2593,
+            "2": 0.239,
+            "3": 0.1928,
+            "4": 0.1427,
+            "5": 0.105,
+            "6": 0.0612
+          },
+          "best_setting": "1",
+          "best_prob": 0.2593,
+          "high_prob": 0.1662,
+          "below_min_games": false
+        },
+        {
+          "name": "ファンキージャグラー2",
+          "number": 1140,
+          "category": "ノーマル",
+          "games": 3422,
+          "bb": 9,
+          "rb": 9,
+          "diff": -1476,
+          "win": false,
+          "posterior": {
+            "1": 0.2315,
+            "2": 0.2217,
+            "3": 0.2138,
+            "4": 0.1675,
+            "5": 0.1193,
+            "6": 0.0461
+          },
+          "best_setting": "1",
+          "best_prob": 0.2315,
+          "high_prob": 0.1655,
+          "below_min_games": false
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3216,
+          "category": "A+AT",
+          "games": 4741,
+          "bb": 25,
+          "rb": 0,
+          "diff": -619,
+          "win": false,
+          "posterior": {
+            "1": 0.2619,
+            "2": 0.2418,
+            "3": 0.193,
+            "4": 0.1415,
+            "5": 0.1031,
+            "6": 0.0587
+          },
+          "best_setting": "1",
+          "best_prob": 0.2619,
+          "high_prob": 0.1618,
+          "below_min_games": false
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3236,
+          "category": "A+AT",
+          "games": 6119,
+          "bb": 38,
+          "rb": 0,
+          "diff": 1619,
+          "win": true,
+          "posterior": {
+            "1": 0.2593,
+            "2": 0.2454,
+            "3": 0.1925,
+            "4": 0.1419,
+            "5": 0.1035,
+            "6": 0.0575
+          },
+          "best_setting": "1",
+          "best_prob": 0.2593,
+          "high_prob": 0.161,
+          "below_min_games": false
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1169,
+          "category": "ノーマル",
+          "games": 4191,
+          "bb": 19,
+          "rb": 11,
+          "diff": 238,
+          "win": true,
+          "posterior": {
+            "1": 0.2592,
+            "2": 0.2428,
+            "3": 0.2055,
+            "4": 0.1316,
+            "5": 0.0904,
+            "6": 0.0706
+          },
+          "best_setting": "1",
+          "best_prob": 0.2592,
+          "high_prob": 0.1609,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1185,
+          "category": "ノーマル",
+          "games": 2080,
+          "bb": 9,
+          "rb": 4,
+          "diff": -95,
+          "win": false,
+          "posterior": {
+            "1": 0.2611,
+            "2": 0.242,
+            "3": 0.1746,
+            "4": 0.1621,
+            "5": 0.0795,
+            "6": 0.0807
+          },
+          "best_setting": "1",
+          "best_prob": 0.2611,
+          "high_prob": 0.1602,
+          "below_min_games": false
+        },
+        {
+          "name": "マッピー",
+          "number": 3196,
+          "category": "A+AT",
+          "games": 8272,
+          "bb": 29,
+          "rb": 15,
+          "diff": -714,
+          "win": false,
+          "posterior": {
+            "1": 0.5057,
+            "2": 0.3375,
+            "5": 0.1098,
+            "6": 0.047
+          },
+          "best_setting": "1",
+          "best_prob": 0.5057,
+          "high_prob": 0.1568,
+          "below_min_games": false
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1156,
+          "category": "ノーマル",
+          "games": 3394,
+          "bb": 11,
+          "rb": 9,
+          "diff": -762,
+          "win": false,
+          "posterior": {
+            "1": 0.2572,
+            "2": 0.2413,
+            "3": 0.2087,
+            "4": 0.1398,
+            "5": 0.0924,
+            "6": 0.0606
+          },
+          "best_setting": "1",
+          "best_prob": 0.2572,
+          "high_prob": 0.153,
+          "below_min_games": false
+        },
+        {
+          "name": "クレアの秘宝伝 ～はじまりの扉と太陽の石～ ボーナストリガーver.",
+          "number": 3209,
+          "category": "BT",
+          "games": 4539,
+          "bb": 18,
+          "rb": 10,
+          "diff": 1096,
+          "win": true,
+          "posterior": {
+            "1": 0.2218,
+            "2": 0.2251,
+            "3": 0.2148,
+            "4": 0.1855,
+            "5": 0.1199,
+            "6": 0.0329
+          },
+          "best_setting": "2",
+          "best_prob": 0.2251,
+          "high_prob": 0.1528,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1138,
+          "category": "ノーマル",
+          "games": 2111,
+          "bb": 8,
+          "rb": 4,
+          "diff": -48,
+          "win": false,
+          "posterior": {
+            "1": 0.2728,
+            "2": 0.2476,
+            "3": 0.1758,
+            "4": 0.1552,
+            "5": 0.0744,
+            "6": 0.0742
+          },
+          "best_setting": "1",
+          "best_prob": 0.2728,
+          "high_prob": 0.1486,
+          "below_min_games": false
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1166,
+          "category": "ノーマル",
+          "games": 5834,
+          "bb": 23,
+          "rb": 17,
+          "diff": 96,
+          "win": true,
+          "posterior": {
+            "1": 0.2452,
+            "2": 0.2456,
+            "3": 0.221,
+            "4": 0.1424,
+            "5": 0.0885,
+            "6": 0.0573
+          },
+          "best_setting": "2",
+          "best_prob": 0.2456,
+          "high_prob": 0.1458,
+          "below_min_games": false
+        },
+        {
+          "name": "キングハナハナ-30",
+          "number": 3167,
+          "category": "ノーマル",
+          "games": 2747,
+          "bb": 7,
+          "rb": 5,
+          "diff": -857,
+          "win": false,
+          "posterior": {
+            "1": 0.3029,
+            "2": 0.2426,
+            "3": 0.1835,
+            "4": 0.1277,
+            "5": 0.0861,
+            "6": 0.0572
+          },
+          "best_setting": "1",
+          "best_prob": 0.3029,
+          "high_prob": 0.1433,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1105,
+          "category": "ノーマル",
+          "games": 3103,
+          "bb": 12,
+          "rb": 7,
+          "diff": 143,
+          "win": true,
+          "posterior": {
+            "1": 0.2572,
+            "2": 0.2491,
+            "3": 0.1861,
+            "4": 0.1653,
+            "5": 0.0712,
+            "6": 0.0711
+          },
+          "best_setting": "1",
+          "best_prob": 0.2572,
+          "high_prob": 0.1423,
+          "below_min_games": false
+        },
+        {
+          "name": "ジャグラーガールズ",
+          "number": 1145,
+          "category": "ノーマル",
+          "games": 5395,
+          "bb": 18,
+          "rb": 15,
+          "diff": -523,
+          "win": false,
+          "posterior": {
+            "1": 0.2595,
+            "2": 0.2605,
+            "3": 0.2097,
+            "4": 0.1284,
+            "5": 0.0975,
+            "6": 0.0446
+          },
+          "best_setting": "2",
+          "best_prob": 0.2605,
+          "high_prob": 0.142,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1175,
+          "category": "ノーマル",
+          "games": 6506,
+          "bb": 24,
+          "rb": 18,
+          "diff": 334,
+          "win": true,
+          "posterior": {
+            "1": 0.183,
+            "2": 0.2322,
+            "3": 0.236,
+            "4": 0.207,
+            "5": 0.0716,
+            "6": 0.0702
+          },
+          "best_setting": "3",
+          "best_prob": 0.236,
+          "high_prob": 0.1418,
+          "below_min_games": false
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3224,
+          "category": "A+AT",
+          "games": 7897,
+          "bb": 51,
+          "rb": 0,
+          "diff": 2381,
+          "win": true,
+          "posterior": {
+            "1": 0.2745,
+            "2": 0.2598,
+            "3": 0.1931,
+            "4": 0.1347,
+            "5": 0.0924,
+            "6": 0.0454
+          },
+          "best_setting": "1",
+          "best_prob": 0.2745,
+          "high_prob": 0.1378,
+          "below_min_games": false
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3228,
+          "category": "A+AT",
+          "games": 4826,
+          "bb": 21,
+          "rb": 0,
+          "diff": -285,
+          "win": false,
+          "posterior": {
+            "1": 0.286,
+            "2": 0.254,
+            "3": 0.1945,
+            "4": 0.1317,
+            "5": 0.0888,
+            "6": 0.045
+          },
+          "best_setting": "1",
+          "best_prob": 0.286,
+          "high_prob": 0.1337,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1210,
+          "category": "ノーマル",
+          "games": 6385,
+          "bb": 24,
+          "rb": 18,
+          "diff": -285,
+          "win": false,
+          "posterior": {
+            "1": 0.2125,
+            "2": 0.2399,
+            "3": 0.2492,
+            "4": 0.1684,
+            "5": 0.1041,
+            "6": 0.0259
+          },
+          "best_setting": "3",
+          "best_prob": 0.2492,
+          "high_prob": 0.13,
+          "below_min_games": false
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3223,
+          "category": "A+AT",
+          "games": 5012,
+          "bb": 22,
+          "rb": 0,
+          "diff": 286,
+          "win": true,
+          "posterior": {
+            "1": 0.2894,
+            "2": 0.2563,
+            "3": 0.1945,
+            "4": 0.1302,
+            "5": 0.0867,
+            "6": 0.043
+          },
+          "best_setting": "1",
+          "best_prob": 0.2894,
+          "high_prob": 0.1296,
+          "below_min_games": false
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3233,
+          "category": "A+AT",
+          "games": 6617,
+          "bb": 37,
+          "rb": 0,
+          "diff": 1905,
+          "win": true,
+          "posterior": {
+            "1": 0.2866,
+            "2": 0.261,
+            "3": 0.1939,
+            "4": 0.1303,
+            "5": 0.0866,
+            "6": 0.0416
+          },
+          "best_setting": "1",
+          "best_prob": 0.2866,
+          "high_prob": 0.1282,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1206,
+          "category": "ノーマル",
+          "games": 4020,
+          "bb": 15,
+          "rb": 10,
+          "diff": -190,
+          "win": false,
+          "posterior": {
+            "1": 0.2591,
+            "2": 0.2577,
+            "3": 0.2194,
+            "4": 0.14,
+            "5": 0.0928,
+            "6": 0.031
+          },
+          "best_setting": "1",
+          "best_prob": 0.2591,
+          "high_prob": 0.1238,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1118,
+          "category": "ノーマル",
+          "games": 2452,
+          "bb": 14,
+          "rb": 4,
+          "diff": 667,
+          "win": true,
+          "posterior": {
+            "1": 0.2966,
+            "2": 0.2642,
+            "3": 0.1571,
+            "4": 0.1594,
+            "5": 0.0592,
+            "6": 0.0634
+          },
+          "best_setting": "1",
+          "best_prob": 0.2966,
+          "high_prob": 0.1226,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1199,
+          "category": "ノーマル",
+          "games": 3509,
+          "bb": 8,
+          "rb": 10,
+          "diff": -904,
+          "win": false,
+          "posterior": {
+            "1": 0.242,
+            "2": 0.2493,
+            "3": 0.2372,
+            "4": 0.1516,
+            "5": 0.0875,
+            "6": 0.0324
+          },
+          "best_setting": "2",
+          "best_prob": 0.2493,
+          "high_prob": 0.12,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1120,
+          "category": "ノーマル",
+          "games": 5714,
+          "bb": 20,
+          "rb": 15,
+          "diff": -95,
+          "win": false,
+          "posterior": {
+            "1": 0.2257,
+            "2": 0.2539,
+            "3": 0.221,
+            "4": 0.1812,
+            "5": 0.0601,
+            "6": 0.058
+          },
+          "best_setting": "2",
+          "best_prob": 0.2539,
+          "high_prob": 0.1181,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1207,
+          "category": "ノーマル",
+          "games": 2437,
+          "bb": 5,
+          "rb": 6,
+          "diff": -1142,
+          "win": false,
+          "posterior": {
+            "1": 0.2701,
+            "2": 0.259,
+            "3": 0.2177,
+            "4": 0.1351,
+            "5": 0.0831,
+            "6": 0.035
+          },
+          "best_setting": "1",
+          "best_prob": 0.2701,
+          "high_prob": 0.1181,
+          "below_min_games": false
+        },
+        {
+          "name": "ファンキージャグラー2",
+          "number": 1144,
+          "category": "ノーマル",
+          "games": 2924,
+          "bb": 7,
+          "rb": 6,
+          "diff": -1095,
+          "win": false,
+          "posterior": {
+            "1": 0.3039,
+            "2": 0.2519,
+            "3": 0.2024,
+            "4": 0.1303,
+            "5": 0.0836,
+            "6": 0.0279
+          },
+          "best_setting": "1",
+          "best_prob": 0.3039,
+          "high_prob": 0.1115,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1183,
+          "category": "ノーマル",
+          "games": 3750,
+          "bb": 16,
+          "rb": 8,
+          "diff": 96,
+          "win": true,
+          "posterior": {
+            "1": 0.29,
+            "2": 0.2721,
+            "3": 0.1754,
+            "4": 0.1579,
+            "5": 0.0517,
+            "6": 0.0529
+          },
+          "best_setting": "1",
+          "best_prob": 0.29,
+          "high_prob": 0.1046,
+          "below_min_games": false
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1157,
+          "category": "ノーマル",
+          "games": 2810,
+          "bb": 10,
+          "rb": 5,
+          "diff": -523,
+          "win": false,
+          "posterior": {
+            "1": 0.3307,
+            "2": 0.2698,
+            "3": 0.1958,
+            "4": 0.1029,
+            "5": 0.061,
+            "6": 0.0397
+          },
+          "best_setting": "1",
+          "best_prob": 0.3307,
+          "high_prob": 0.1007,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1119,
+          "category": "ノーマル",
+          "games": 2388,
+          "bb": 7,
+          "rb": 4,
+          "diff": -809,
+          "win": false,
+          "posterior": {
+            "1": 0.3287,
+            "2": 0.2729,
+            "3": 0.1678,
+            "4": 0.1306,
+            "5": 0.0509,
+            "6": 0.0491
+          },
+          "best_setting": "1",
+          "best_prob": 0.3287,
+          "high_prob": 0.1,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1215,
+          "category": "ノーマル",
+          "games": 6444,
+          "bb": 27,
+          "rb": 16,
+          "diff": 286,
+          "win": true,
+          "posterior": {
+            "1": 0.2758,
+            "2": 0.2799,
+            "3": 0.226,
+            "4": 0.1261,
+            "5": 0.0769,
+            "6": 0.0152
+          },
+          "best_setting": "2",
+          "best_prob": 0.2799,
+          "high_prob": 0.0921,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1189,
+          "category": "ノーマル",
+          "games": 2934,
+          "bb": 10,
+          "rb": 5,
+          "diff": -714,
+          "win": false,
+          "posterior": {
+            "1": 0.3502,
+            "2": 0.286,
+            "3": 0.1599,
+            "4": 0.1249,
+            "5": 0.0399,
+            "6": 0.0391
+          },
+          "best_setting": "1",
+          "best_prob": 0.3502,
+          "high_prob": 0.079,
+          "below_min_games": false
+        },
+        {
+          "name": "ハッピージャグラーVIII",
+          "number": 1155,
+          "category": "ノーマル",
+          "games": 3953,
+          "bb": 15,
+          "rb": 7,
+          "diff": -285,
+          "win": false,
+          "posterior": {
+            "1": 0.3655,
+            "2": 0.267,
+            "3": 0.1849,
+            "4": 0.1045,
+            "5": 0.051,
+            "6": 0.0271
+          },
+          "best_setting": "1",
+          "best_prob": 0.3655,
+          "high_prob": 0.0781,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1102,
+          "category": "ノーマル",
+          "games": 2136,
+          "bb": 9,
+          "rb": 2,
+          "diff": -142,
+          "win": false,
+          "posterior": {
+            "1": 0.3847,
+            "2": 0.2898,
+            "3": 0.1392,
+            "4": 0.1151,
+            "5": 0.0354,
+            "6": 0.0358
+          },
+          "best_setting": "1",
+          "best_prob": 0.3847,
+          "high_prob": 0.0712,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1201,
+          "category": "ノーマル",
+          "games": 5948,
+          "bb": 21,
+          "rb": 15,
+          "diff": -523,
+          "win": false,
+          "posterior": {
+            "1": 0.2921,
+            "2": 0.2904,
+            "3": 0.2307,
+            "4": 0.1155,
+            "5": 0.0597,
+            "6": 0.0115
+          },
+          "best_setting": "1",
+          "best_prob": 0.2921,
+          "high_prob": 0.0712,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1200,
+          "category": "ノーマル",
+          "games": 4192,
+          "bb": 12,
+          "rb": 10,
+          "diff": -1047,
+          "win": false,
+          "posterior": {
+            "1": 0.311,
+            "2": 0.2921,
+            "3": 0.2193,
+            "4": 0.1082,
+            "5": 0.0555,
+            "6": 0.0139
+          },
+          "best_setting": "1",
+          "best_prob": 0.311,
+          "high_prob": 0.0694,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1209,
+          "category": "ノーマル",
+          "games": 3320,
+          "bb": 9,
+          "rb": 7,
+          "diff": -1142,
+          "win": false,
+          "posterior": {
+            "1": 0.3298,
+            "2": 0.2956,
+            "3": 0.2058,
+            "4": 0.1002,
+            "5": 0.0535,
+            "6": 0.0151
+          },
+          "best_setting": "1",
+          "best_prob": 0.3298,
+          "high_prob": 0.0686,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1186,
+          "category": "ノーマル",
+          "games": 2522,
+          "bb": 11,
+          "rb": 3,
+          "diff": -48,
+          "win": false,
+          "posterior": {
+            "1": 0.3838,
+            "2": 0.2934,
+            "3": 0.1393,
+            "4": 0.1165,
+            "5": 0.0332,
+            "6": 0.0338
+          },
+          "best_setting": "1",
+          "best_prob": 0.3838,
+          "high_prob": 0.067,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1197,
+          "category": "ノーマル",
+          "games": 5590,
+          "bb": 21,
+          "rb": 13,
+          "diff": -904,
+          "win": false,
+          "posterior": {
+            "1": 0.3208,
+            "2": 0.3017,
+            "3": 0.2134,
+            "4": 0.1006,
+            "5": 0.0534,
+            "6": 0.0101
+          },
+          "best_setting": "1",
+          "best_prob": 0.3208,
+          "high_prob": 0.0635,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1194,
+          "category": "ノーマル",
+          "games": 2069,
+          "bb": 3,
+          "rb": 2,
+          "diff": -1476,
+          "win": false,
+          "posterior": {
+            "1": 0.409,
+            "2": 0.291,
+            "3": 0.1447,
+            "4": 0.0957,
+            "5": 0.031,
+            "6": 0.0286
+          },
+          "best_setting": "1",
+          "best_prob": 0.409,
+          "high_prob": 0.0596,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1204,
+          "category": "ノーマル",
+          "games": 3464,
+          "bb": 12,
+          "rb": 6,
+          "diff": -381,
+          "win": false,
+          "posterior": {
+            "1": 0.3678,
+            "2": 0.3098,
+            "3": 0.1853,
+            "4": 0.0817,
+            "5": 0.0445,
+            "6": 0.0109
+          },
+          "best_setting": "1",
+          "best_prob": 0.3678,
+          "high_prob": 0.0554,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1213,
+          "category": "ノーマル",
+          "games": 6914,
+          "bb": 21,
+          "rb": 18,
+          "diff": -1333,
+          "win": false,
+          "posterior": {
+            "1": 0.3078,
+            "2": 0.3074,
+            "3": 0.2403,
+            "4": 0.0993,
+            "5": 0.0397,
+            "6": 0.0055
+          },
+          "best_setting": "1",
+          "best_prob": 0.3078,
+          "high_prob": 0.0452,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1216,
+          "category": "ノーマル",
+          "games": 4394,
+          "bb": 15,
+          "rb": 8,
+          "diff": -1285,
+          "win": false,
+          "posterior": {
+            "1": 0.395,
+            "2": 0.3247,
+            "3": 0.1778,
+            "4": 0.066,
+            "5": 0.031,
+            "6": 0.0055
+          },
+          "best_setting": "1",
+          "best_prob": 0.395,
+          "high_prob": 0.0365,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1198,
+          "category": "ノーマル",
+          "games": 2969,
+          "bb": 8,
+          "rb": 3,
+          "diff": -1238,
+          "win": false,
+          "posterior": {
+            "1": 0.4432,
+            "2": 0.3295,
+            "3": 0.1521,
+            "4": 0.0492,
+            "5": 0.0218,
+            "6": 0.0042
+          },
+          "best_setting": "1",
+          "best_prob": 0.4432,
+          "high_prob": 0.026,
+          "below_min_games": false
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1179,
+          "category": "ノーマル",
+          "games": 5265,
+          "bb": 21,
+          "rb": 9,
+          "diff": 96,
+          "win": true,
+          "posterior": {
+            "1": 0.4512,
+            "2": 0.3269,
+            "3": 0.1157,
+            "4": 0.0843,
+            "5": 0.011,
+            "6": 0.011
+          },
+          "best_setting": "1",
+          "best_prob": 0.4512,
+          "high_prob": 0.022,
+          "below_min_games": false
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1203,
+          "category": "ノーマル",
+          "games": 6701,
+          "bb": 22,
+          "rb": 14,
+          "diff": -1285,
+          "win": false,
+          "posterior": {
+            "1": 0.4179,
+            "2": 0.3433,
+            "3": 0.173,
+            "4": 0.0477,
+            "5": 0.0165,
+            "6": 0.0015
+          },
+          "best_setting": "1",
+          "best_prob": 0.4179,
+          "high_prob": 0.018,
+          "below_min_games": false
+        },
+        {
+          "name": "ニューキングハナハナV‐30",
+          "number": 3174,
+          "category": "BT",
+          "games": 6273,
+          "bb": 16,
+          "rb": 15,
+          "diff": -1809,
+          "win": false,
+          "posterior": {
+            "1": 0.2915,
+            "2": 0.2805,
+            "3": 0.2466,
+            "4": 0.1814
+          },
+          "best_setting": "1",
+          "best_prob": 0.2915,
+          "high_prob": 0,
+          "below_min_games": false
+        },
+        {
+          "name": "ニューキングハナハナV‐30",
+          "number": 3175,
+          "category": "BT",
+          "games": 2956,
+          "bb": 11,
+          "rb": 8,
+          "diff": 96,
+          "win": true,
+          "posterior": {
+            "1": 0.2079,
+            "2": 0.2355,
+            "3": 0.2655,
+            "4": 0.2911
+          },
+          "best_setting": "4",
+          "best_prob": 0.2911,
+          "high_prob": 0,
+          "below_min_games": false
+        },
+        {
+          "name": "ニューキングハナハナV‐30",
+          "number": 3176,
+          "category": "BT",
+          "games": 7606,
+          "bb": 42,
+          "rb": 27,
+          "diff": 6000,
+          "win": true,
+          "posterior": {
+            "1": 0.02,
+            "2": 0.0557,
+            "3": 0.1847,
+            "4": 0.7395
+          },
+          "best_setting": "4",
+          "best_prob": 0.7395,
+          "high_prob": 0,
+          "below_min_games": false
+        },
+        {
+          "name": "ニューキングハナハナV‐30",
+          "number": 3180,
+          "category": "BT",
+          "games": 3214,
+          "bb": 14,
+          "rb": 7,
+          "diff": 715,
+          "win": true,
+          "posterior": {
+            "1": 0.2162,
+            "2": 0.2396,
+            "3": 0.2632,
+            "4": 0.2809
+          },
+          "best_setting": "4",
+          "best_prob": 0.2809,
+          "high_prob": 0,
+          "below_min_games": false
+        },
+        {
+          "name": "スマスロ ハナビ",
+          "number": 3146,
+          "category": "A+AT",
+          "games": 1349,
+          "bb": 3,
+          "rb": 5,
+          "diff": -285,
+          "win": false,
+          "posterior": {
+            "1": 0.2217,
+            "2": 0.2475,
+            "5": 0.2693,
+            "6": 0.2615
+          },
+          "best_setting": "5",
+          "best_prob": 0.2693,
+          "high_prob": 0.5308,
+          "below_min_games": true
+        },
+        {
+          "name": "ディスクアップ ULTRAREMIX",
+          "number": 2254,
+          "category": "A+AT",
+          "games": 1530,
+          "bb": 3,
+          "rb": 4,
+          "diff": -1095,
+          "win": false,
+          "posterior": {
+            "1": 0.2592,
+            "2": 0.2613,
+            "5": 0.2597,
+            "6": 0.2198
+          },
+          "best_setting": "2",
+          "best_prob": 0.2613,
+          "high_prob": 0.4795,
+          "below_min_games": true
+        },
+        {
+          "name": "スマスロ サンダーV",
+          "number": 3136,
+          "category": "BT",
+          "games": 773,
+          "bb": 1,
+          "rb": 2,
+          "diff": -523,
+          "win": false,
+          "posterior": {
+            "1": 0.2608,
+            "2": 0.2602,
+            "5": 0.249,
+            "6": 0.2299
+          },
+          "best_setting": "1",
+          "best_prob": 0.2608,
+          "high_prob": 0.4789,
+          "below_min_games": true
+        },
+        {
+          "name": "SHAKE BONUS TRIGGER",
+          "number": 3206,
+          "category": "BT",
+          "games": 913,
+          "bb": 0,
+          "rb": 3,
+          "diff": -1000,
+          "win": false,
+          "posterior": {
+            "1": 0.2737,
+            "2": 0.2625,
+            "5": 0.2632,
+            "6": 0.2007
+          },
+          "best_setting": "1",
+          "best_prob": 0.2737,
+          "high_prob": 0.4638,
+          "below_min_games": true
+        },
+        {
+          "name": "新ハナビ",
+          "number": 3189,
+          "category": "ノーマル",
+          "games": 429,
+          "bb": 0,
+          "rb": 1,
+          "diff": -333,
+          "win": false,
+          "posterior": {
+            "1": 0.2832,
+            "2": 0.2638,
+            "5": 0.2372,
+            "6": 0.2158
+          },
+          "best_setting": "1",
+          "best_prob": 0.2832,
+          "high_prob": 0.4531,
+          "below_min_games": true
+        },
+        {
+          "name": "スマスロ サンダーV",
+          "number": 3134,
+          "category": "BT",
+          "games": 328,
+          "bb": 1,
+          "rb": 0,
+          "diff": -48,
+          "win": false,
+          "posterior": {
+            "1": 0.287,
+            "2": 0.2658,
+            "5": 0.2348,
+            "6": 0.2123
+          },
+          "best_setting": "1",
+          "best_prob": 0.287,
+          "high_prob": 0.4472,
+          "below_min_games": true
+        },
+        {
+          "name": "不二子BT",
+          "number": 3142,
+          "category": "BT",
+          "games": 699,
+          "bb": 2,
+          "rb": 3,
+          "diff": -285,
+          "win": false,
+          "posterior": {
+            "1": 0.1842,
+            "2": 0.1918,
+            "4": 0.2024,
+            "5": 0.21,
+            "6": 0.2117
+          },
+          "best_setting": "6",
+          "best_prob": 0.2117,
+          "high_prob": 0.4216,
+          "below_min_games": true
+        },
+        {
+          "name": "翔べ！ハーレムエース",
+          "number": 3211,
+          "category": "BT",
+          "games": 1064,
+          "bb": 4,
+          "rb": 1,
+          "diff": 762,
+          "win": true,
+          "posterior": {
+            "1": 0.3,
+            "2": 0.2833,
+            "5": 0.2443,
+            "6": 0.1724
+          },
+          "best_setting": "1",
+          "best_prob": 0.3,
+          "high_prob": 0.4167,
+          "below_min_games": true
+        },
+        {
+          "name": "スマスロ サンダーV",
+          "number": 3138,
+          "category": "BT",
+          "games": 694,
+          "bb": 2,
+          "rb": 0,
+          "diff": -381,
+          "win": false,
+          "posterior": {
+            "1": 0.3304,
+            "2": 0.2806,
+            "5": 0.2154,
+            "6": 0.1736
+          },
+          "best_setting": "1",
+          "best_prob": 0.3304,
+          "high_prob": 0.389,
+          "below_min_games": true
+        },
+        {
+          "name": "スマスロ ハナビ",
+          "number": 3149,
+          "category": "A+AT",
+          "games": 1172,
+          "bb": 2,
+          "rb": 2,
+          "diff": -666,
+          "win": false,
+          "posterior": {
+            "1": 0.3296,
+            "2": 0.2851,
+            "5": 0.221,
+            "6": 0.1643
+          },
+          "best_setting": "1",
+          "best_prob": 0.3296,
+          "high_prob": 0.3853,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1124,
+          "category": "ノーマル",
+          "games": 1295,
+          "bb": 2,
+          "rb": 5,
+          "diff": -381,
+          "win": false,
+          "posterior": {
+            "1": 0.1229,
+            "2": 0.1426,
+            "3": 0.187,
+            "4": 0.1745,
+            "5": 0.1909,
+            "6": 0.1821
+          },
+          "best_setting": "5",
+          "best_prob": 0.1909,
+          "high_prob": 0.373,
+          "below_min_games": true
+        },
+        {
+          "name": "ディスクアップ ULTRAREMIX",
+          "number": 2253,
+          "category": "A+AT",
+          "games": 1114,
+          "bb": 3,
+          "rb": 1,
+          "diff": -285,
+          "win": false,
+          "posterior": {
+            "1": 0.3245,
+            "2": 0.3064,
+            "5": 0.2228,
+            "6": 0.1463
+          },
+          "best_setting": "1",
+          "best_prob": 0.3245,
+          "high_prob": 0.3691,
+          "below_min_games": true
+        },
+        {
+          "name": "スマスロ ハナビ",
+          "number": 3148,
+          "category": "A+AT",
+          "games": 1319,
+          "bb": 3,
+          "rb": 2,
+          "diff": -381,
+          "win": false,
+          "posterior": {
+            "1": 0.3435,
+            "2": 0.2887,
+            "5": 0.2138,
+            "6": 0.154
+          },
+          "best_setting": "1",
+          "best_prob": 0.3435,
+          "high_prob": 0.3678,
+          "below_min_games": true
+        },
+        {
+          "name": "スマスロ ハナビ",
+          "number": 3145,
+          "category": "A+AT",
+          "games": 1363,
+          "bb": 6,
+          "rb": 1,
+          "diff": 191,
+          "win": true,
+          "posterior": {
+            "1": 0.3662,
+            "2": 0.2903,
+            "5": 0.1997,
+            "6": 0.1438
+          },
+          "best_setting": "1",
+          "best_prob": 0.3662,
+          "high_prob": 0.3435,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1190,
+          "category": "ノーマル",
+          "games": 819,
+          "bb": 1,
+          "rb": 3,
+          "diff": -428,
+          "win": false,
+          "posterior": {
+            "1": 0.1464,
+            "2": 0.1579,
+            "3": 0.1817,
+            "4": 0.1707,
+            "5": 0.1746,
+            "6": 0.1687
+          },
+          "best_setting": "3",
+          "best_prob": 0.1817,
+          "high_prob": 0.3433,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1115,
+          "category": "ノーマル",
+          "games": 1993,
+          "bb": 11,
+          "rb": 6,
+          "diff": 953,
+          "win": true,
+          "posterior": {
+            "1": 0.1351,
+            "2": 0.1594,
+            "3": 0.1756,
+            "4": 0.2004,
+            "5": 0.1605,
+            "6": 0.1689
+          },
+          "best_setting": "4",
+          "best_prob": 0.2004,
+          "high_prob": 0.3294,
+          "below_min_games": true
+        },
+        {
+          "name": "喰霊‐零‐Re",
+          "number": 2163,
+          "category": "A+AT",
+          "games": 1046,
+          "bb": 5,
+          "rb": 0,
+          "diff": -762,
+          "win": false,
+          "posterior": {
+            "1": 0.1696,
+            "2": 0.1693,
+            "3": 0.1683,
+            "4": 0.1662,
+            "5": 0.1646,
+            "6": 0.162
+          },
+          "best_setting": "1",
+          "best_prob": 0.1696,
+          "high_prob": 0.3266,
+          "below_min_games": true
+        },
+        {
+          "name": "ディスクアップ ULTRAREMIX",
+          "number": 2251,
+          "category": "A+AT",
+          "games": 1714,
+          "bb": 4,
+          "rb": 2,
+          "diff": -714,
+          "win": false,
+          "posterior": {
+            "1": 0.3497,
+            "2": 0.3237,
+            "5": 0.2105,
+            "6": 0.1161
+          },
+          "best_setting": "1",
+          "best_prob": 0.3497,
+          "high_prob": 0.3266,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1137,
+          "category": "ノーマル",
+          "games": 713,
+          "bb": 4,
+          "rb": 2,
+          "diff": 524,
+          "win": true,
+          "posterior": {
+            "1": 0.1615,
+            "2": 0.1691,
+            "3": 0.1703,
+            "4": 0.1777,
+            "5": 0.1591,
+            "6": 0.1622
+          },
+          "best_setting": "4",
+          "best_prob": 0.1777,
+          "high_prob": 0.3213,
+          "below_min_games": true
+        },
+        {
+          "name": "A‐SLOT+ 異世界かるてっと",
+          "number": 3203,
+          "category": "BT",
+          "games": 1221,
+          "bb": 4,
+          "rb": 4,
+          "diff": -619,
+          "win": false,
+          "posterior": {
+            "1": 0.3542,
+            "2": 0.3271,
+            "5": 0.1999,
+            "6": 0.1188
+          },
+          "best_setting": "1",
+          "best_prob": 0.3542,
+          "high_prob": 0.3187,
+          "below_min_games": true
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3217,
+          "category": "A+AT",
+          "games": 512,
+          "bb": 3,
+          "rb": 0,
+          "diff": -333,
+          "win": false,
+          "posterior": {
+            "1": 0.1755,
+            "2": 0.1744,
+            "3": 0.1706,
+            "4": 0.1658,
+            "5": 0.161,
+            "6": 0.1526
+          },
+          "best_setting": "1",
+          "best_prob": 0.1755,
+          "high_prob": 0.3137,
+          "below_min_games": true
+        },
+        {
+          "name": "キングハナハナ-30",
+          "number": 3170,
+          "category": "ノーマル",
+          "games": 804,
+          "bb": 1,
+          "rb": 3,
+          "diff": -428,
+          "win": false,
+          "posterior": {
+            "1": 0.1756,
+            "2": 0.1773,
+            "3": 0.1744,
+            "4": 0.1672,
+            "5": 0.1578,
+            "6": 0.1478
+          },
+          "best_setting": "2",
+          "best_prob": 0.1773,
+          "high_prob": 0.3056,
+          "below_min_games": true
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3227,
+          "category": "A+AT",
+          "games": 723,
+          "bb": 4,
+          "rb": 0,
+          "diff": -523,
+          "win": false,
+          "posterior": {
+            "1": 0.1803,
+            "2": 0.1784,
+            "3": 0.1727,
+            "4": 0.1652,
+            "5": 0.1579,
+            "6": 0.1456
+          },
+          "best_setting": "1",
+          "best_prob": 0.1803,
+          "high_prob": 0.3034,
+          "below_min_games": true
+        },
+        {
+          "name": "A‐SLOT+ この素晴らしい世界に祝福を！",
+          "number": 3204,
+          "category": "A+AT",
+          "games": 1268,
+          "bb": 2,
+          "rb": 4,
+          "diff": -809,
+          "win": false,
+          "posterior": {
+            "1": 0.1797,
+            "2": 0.1849,
+            "3": 0.1703,
+            "4": 0.1665,
+            "5": 0.1573,
+            "6": 0.1413
+          },
+          "best_setting": "2",
+          "best_prob": 0.1849,
+          "high_prob": 0.2986,
+          "below_min_games": true
+        },
+        {
+          "name": "うみねこのなく頃に2",
+          "number": 2244,
+          "category": "A+AT",
+          "games": 1135,
+          "bb": 1,
+          "rb": 3,
+          "diff": -857,
+          "win": false,
+          "posterior": {
+            "1": 0.1981,
+            "2": 0.1849,
+            "3": 0.17,
+            "4": 0.158,
+            "5": 0.1482,
+            "6": 0.1407
+          },
+          "best_setting": "1",
+          "best_prob": 0.1981,
+          "high_prob": 0.289,
+          "below_min_games": true
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3221,
+          "category": "A+AT",
+          "games": 1438,
+          "bb": 9,
+          "rb": 0,
+          "diff": 334,
+          "win": true,
+          "posterior": {
+            "1": 0.1885,
+            "2": 0.1862,
+            "3": 0.176,
+            "4": 0.164,
+            "5": 0.1524,
+            "6": 0.133
+          },
+          "best_setting": "1",
+          "best_prob": 0.1885,
+          "high_prob": 0.2854,
+          "below_min_games": true
+        },
+        {
+          "name": "うみねこのなく頃に2",
+          "number": 2245,
+          "category": "A+AT",
+          "games": 1039,
+          "bb": 1,
+          "rb": 2,
+          "diff": -571,
+          "win": false,
+          "posterior": {
+            "1": 0.2009,
+            "2": 0.1866,
+            "3": 0.1703,
+            "4": 0.1576,
+            "5": 0.1465,
+            "6": 0.1382
+          },
+          "best_setting": "1",
+          "best_prob": 0.2009,
+          "high_prob": 0.2846,
+          "below_min_games": true
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3225,
+          "category": "A+AT",
+          "games": 722,
+          "bb": 2,
+          "rb": 0,
+          "diff": -714,
+          "win": false,
+          "posterior": {
+            "1": 0.1906,
+            "2": 0.1855,
+            "3": 0.1765,
+            "4": 0.1634,
+            "5": 0.1512,
+            "6": 0.1328
+          },
+          "best_setting": "1",
+          "best_prob": 0.1906,
+          "high_prob": 0.284,
+          "below_min_games": true
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3220,
+          "category": "A+AT",
+          "games": 947,
+          "bb": 4,
+          "rb": 0,
+          "diff": -381,
+          "win": false,
+          "posterior": {
+            "1": 0.191,
+            "2": 0.1864,
+            "3": 0.1767,
+            "4": 0.1634,
+            "5": 0.1509,
+            "6": 0.1316
+          },
+          "best_setting": "1",
+          "best_prob": 0.191,
+          "high_prob": 0.2825,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1174,
+          "category": "ノーマル",
+          "games": 1676,
+          "bb": 4,
+          "rb": 5,
+          "diff": -333,
+          "win": false,
+          "posterior": {
+            "1": 0.1685,
+            "2": 0.1805,
+            "3": 0.1941,
+            "4": 0.1749,
+            "5": 0.1437,
+            "6": 0.1382
+          },
+          "best_setting": "3",
+          "best_prob": 0.1941,
+          "high_prob": 0.2819,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1128,
+          "category": "ノーマル",
+          "games": 1036,
+          "bb": 1,
+          "rb": 3,
+          "diff": -666,
+          "win": false,
+          "posterior": {
+            "1": 0.1807,
+            "2": 0.1834,
+            "3": 0.1886,
+            "4": 0.1658,
+            "5": 0.1441,
+            "6": 0.1374
+          },
+          "best_setting": "3",
+          "best_prob": 0.1886,
+          "high_prob": 0.2815,
+          "below_min_games": true
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3232,
+          "category": "A+AT",
+          "games": 577,
+          "bb": 0,
+          "rb": 0,
+          "diff": -857,
+          "win": false,
+          "posterior": {
+            "1": 0.1941,
+            "2": 0.1874,
+            "3": 0.1777,
+            "4": 0.1627,
+            "5": 0.149,
+            "6": 0.1292
+          },
+          "best_setting": "1",
+          "best_prob": 0.1941,
+          "high_prob": 0.2782,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1117,
+          "category": "ノーマル",
+          "games": 476,
+          "bb": 0,
+          "rb": 1,
+          "diff": -428,
+          "win": false,
+          "posterior": {
+            "1": 0.1956,
+            "2": 0.1889,
+            "3": 0.1781,
+            "4": 0.1617,
+            "5": 0.1399,
+            "6": 0.1359
+          },
+          "best_setting": "1",
+          "best_prob": 0.1956,
+          "high_prob": 0.2758,
+          "below_min_games": true
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3219,
+          "category": "A+AT",
+          "games": 1964,
+          "bb": 13,
+          "rb": 0,
+          "diff": 1000,
+          "win": true,
+          "posterior": {
+            "1": 0.1928,
+            "2": 0.1907,
+            "3": 0.1776,
+            "4": 0.1632,
+            "5": 0.1494,
+            "6": 0.1262
+          },
+          "best_setting": "1",
+          "best_prob": 0.1928,
+          "high_prob": 0.2756,
+          "below_min_games": true
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3235,
+          "category": "A+AT",
+          "games": 1237,
+          "bb": 6,
+          "rb": 0,
+          "diff": -476,
+          "win": false,
+          "posterior": {
+            "1": 0.1945,
+            "2": 0.1896,
+            "3": 0.178,
+            "4": 0.1627,
+            "5": 0.1486,
+            "6": 0.1267
+          },
+          "best_setting": "1",
+          "best_prob": 0.1945,
+          "high_prob": 0.2752,
+          "below_min_games": true
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1160,
+          "category": "ノーマル",
+          "games": 669,
+          "bb": 0,
+          "rb": 2,
+          "diff": -714,
+          "win": false,
+          "posterior": {
+            "1": 0.1872,
+            "2": 0.1859,
+            "3": 0.1826,
+            "4": 0.1694,
+            "5": 0.1501,
+            "6": 0.1249
+          },
+          "best_setting": "1",
+          "best_prob": 0.1872,
+          "high_prob": 0.275,
+          "below_min_games": true
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3215,
+          "category": "A+AT",
+          "games": 1464,
+          "bb": 8,
+          "rb": 0,
+          "diff": -762,
+          "win": false,
+          "posterior": {
+            "1": 0.1949,
+            "2": 0.1906,
+            "3": 0.1782,
+            "4": 0.1627,
+            "5": 0.1482,
+            "6": 0.1254
+          },
+          "best_setting": "1",
+          "best_prob": 0.1949,
+          "high_prob": 0.2736,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1187,
+          "category": "ノーマル",
+          "games": 887,
+          "bb": 4,
+          "rb": 2,
+          "diff": 143,
+          "win": true,
+          "posterior": {
+            "1": 0.1902,
+            "2": 0.1898,
+            "3": 0.1746,
+            "4": 0.1727,
+            "5": 0.1357,
+            "6": 0.1369
+          },
+          "best_setting": "1",
+          "best_prob": 0.1902,
+          "high_prob": 0.2726,
+          "below_min_games": true
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3230,
+          "category": "A+AT",
+          "games": 1378,
+          "bb": 7,
+          "rb": 0,
+          "diff": -285,
+          "win": false,
+          "posterior": {
+            "1": 0.196,
+            "2": 0.1911,
+            "3": 0.1786,
+            "4": 0.1624,
+            "5": 0.1475,
+            "6": 0.1244
+          },
+          "best_setting": "1",
+          "best_prob": 0.196,
+          "high_prob": 0.2719,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1125,
+          "category": "ノーマル",
+          "games": 545,
+          "bb": 1,
+          "rb": 1,
+          "diff": -381,
+          "win": false,
+          "posterior": {
+            "1": 0.2018,
+            "2": 0.1936,
+            "3": 0.1761,
+            "4": 0.163,
+            "5": 0.1339,
+            "6": 0.1316
+          },
+          "best_setting": "1",
+          "best_prob": 0.2018,
+          "high_prob": 0.2655,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1133,
+          "category": "ノーマル",
+          "games": 1078,
+          "bb": 9,
+          "rb": 2,
+          "diff": 1238,
+          "win": true,
+          "posterior": {
+            "1": 0.1936,
+            "2": 0.1952,
+            "3": 0.1625,
+            "4": 0.1858,
+            "5": 0.1265,
+            "6": 0.1364
+          },
+          "best_setting": "2",
+          "best_prob": 0.1952,
+          "high_prob": 0.2629,
+          "below_min_games": true
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3237,
+          "category": "A+AT",
+          "games": 1079,
+          "bb": 3,
+          "rb": 0,
+          "diff": -428,
+          "win": false,
+          "posterior": {
+            "1": 0.2025,
+            "2": 0.1945,
+            "3": 0.1806,
+            "4": 0.1609,
+            "5": 0.1433,
+            "6": 0.1182
+          },
+          "best_setting": "1",
+          "best_prob": 0.2025,
+          "high_prob": 0.2615,
+          "below_min_games": true
+        },
+        {
+          "name": "ハッピージャグラーVIII",
+          "number": 1153,
+          "category": "ノーマル",
+          "games": 1291,
+          "bb": 5,
+          "rb": 3,
+          "diff": -95,
+          "win": false,
+          "posterior": {
+            "1": 0.2005,
+            "2": 0.1935,
+            "3": 0.1829,
+            "4": 0.1638,
+            "5": 0.1396,
+            "6": 0.1197
+          },
+          "best_setting": "1",
+          "best_prob": 0.2005,
+          "high_prob": 0.2594,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1180,
+          "category": "ノーマル",
+          "games": 317,
+          "bb": 1,
+          "rb": 0,
+          "diff": -190,
+          "win": false,
+          "posterior": {
+            "1": 0.216,
+            "2": 0.2005,
+            "3": 0.17,
+            "4": 0.1607,
+            "5": 0.1266,
+            "6": 0.1262
+          },
+          "best_setting": "1",
+          "best_prob": 0.216,
+          "high_prob": 0.2528,
+          "below_min_games": true
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3238,
+          "category": "A+AT",
+          "games": 1410,
+          "bb": 5,
+          "rb": 0,
+          "diff": -1000,
+          "win": false,
+          "posterior": {
+            "1": 0.208,
+            "2": 0.199,
+            "3": 0.1823,
+            "4": 0.1596,
+            "5": 0.1397,
+            "6": 0.1114
+          },
+          "best_setting": "1",
+          "best_prob": 0.208,
+          "high_prob": 0.251,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1132,
+          "category": "ノーマル",
+          "games": 1554,
+          "bb": 5,
+          "rb": 4,
+          "diff": -381,
+          "win": false,
+          "posterior": {
+            "1": 0.1932,
+            "2": 0.1969,
+            "3": 0.1867,
+            "4": 0.1731,
+            "5": 0.1261,
+            "6": 0.124
+          },
+          "best_setting": "2",
+          "best_prob": 0.1969,
+          "high_prob": 0.2501,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1122,
+          "category": "ノーマル",
+          "games": 591,
+          "bb": 0,
+          "rb": 1,
+          "diff": -571,
+          "win": false,
+          "posterior": {
+            "1": 0.216,
+            "2": 0.202,
+            "3": 0.1795,
+            "4": 0.1573,
+            "5": 0.1248,
+            "6": 0.1204
+          },
+          "best_setting": "1",
+          "best_prob": 0.216,
+          "high_prob": 0.2452,
+          "below_min_games": true
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1167,
+          "category": "ノーマル",
+          "games": 1002,
+          "bb": 4,
+          "rb": 2,
+          "diff": -95,
+          "win": false,
+          "posterior": {
+            "1": 0.2151,
+            "2": 0.2031,
+            "3": 0.1848,
+            "4": 0.1519,
+            "5": 0.1299,
+            "6": 0.1153
+          },
+          "best_setting": "1",
+          "best_prob": 0.2151,
+          "high_prob": 0.2451,
+          "below_min_games": true
+        },
+        {
+          "name": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE‐ART",
+          "number": 3234,
+          "category": "A+AT",
+          "games": 1980,
+          "bb": 9,
+          "rb": 0,
+          "diff": -952,
+          "win": false,
+          "posterior": {
+            "1": 0.2144,
+            "2": 0.2049,
+            "3": 0.1842,
+            "4": 0.158,
+            "5": 0.1352,
+            "6": 0.1032
+          },
+          "best_setting": "1",
+          "best_prob": 0.2144,
+          "high_prob": 0.2385,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1178,
+          "category": "ノーマル",
+          "games": 1999,
+          "bb": 8,
+          "rb": 5,
+          "diff": 286,
+          "win": true,
+          "posterior": {
+            "1": 0.1989,
+            "2": 0.2049,
+            "3": 0.1863,
+            "4": 0.1788,
+            "5": 0.1153,
+            "6": 0.1157
+          },
+          "best_setting": "2",
+          "best_prob": 0.2049,
+          "high_prob": 0.231,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1127,
+          "category": "ノーマル",
+          "games": 680,
+          "bb": 1,
+          "rb": 1,
+          "diff": -381,
+          "win": false,
+          "posterior": {
+            "1": 0.226,
+            "2": 0.2089,
+            "3": 0.1771,
+            "4": 0.1573,
+            "5": 0.1168,
+            "6": 0.1138
+          },
+          "best_setting": "1",
+          "best_prob": 0.226,
+          "high_prob": 0.2306,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1192,
+          "category": "ノーマル",
+          "games": 959,
+          "bb": 0,
+          "rb": 2,
+          "diff": -857,
+          "win": false,
+          "posterior": {
+            "1": 0.2266,
+            "2": 0.2108,
+            "3": 0.1868,
+            "4": 0.1536,
+            "5": 0.1144,
+            "6": 0.1079
+          },
+          "best_setting": "1",
+          "best_prob": 0.2266,
+          "high_prob": 0.2223,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1176,
+          "category": "ノーマル",
+          "games": 727,
+          "bb": 1,
+          "rb": 1,
+          "diff": -619,
+          "win": false,
+          "posterior": {
+            "1": 0.2346,
+            "2": 0.214,
+            "3": 0.1771,
+            "4": 0.1551,
+            "5": 0.1111,
+            "6": 0.108
+          },
+          "best_setting": "1",
+          "best_prob": 0.2346,
+          "high_prob": 0.2191,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1131,
+          "category": "ノーマル",
+          "games": 825,
+          "bb": 4,
+          "rb": 1,
+          "diff": 143,
+          "win": true,
+          "posterior": {
+            "1": 0.2339,
+            "2": 0.2157,
+            "3": 0.1696,
+            "4": 0.1628,
+            "5": 0.1084,
+            "6": 0.1097
+          },
+          "best_setting": "1",
+          "best_prob": 0.2339,
+          "high_prob": 0.2181,
+          "below_min_games": true
+        },
+        {
+          "name": "ハッピージャグラーVIII",
+          "number": 1150,
+          "category": "ノーマル",
+          "games": 1088,
+          "bb": 1,
+          "rb": 3,
+          "diff": -1000,
+          "win": false,
+          "posterior": {
+            "1": 0.2151,
+            "2": 0.2123,
+            "3": 0.1922,
+            "4": 0.1638,
+            "5": 0.1235,
+            "6": 0.0931
+          },
+          "best_setting": "1",
+          "best_prob": 0.2151,
+          "high_prob": 0.2166,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1100,
+          "category": "ノーマル",
+          "games": 1147,
+          "bb": 5,
+          "rb": 2,
+          "diff": 191,
+          "win": true,
+          "posterior": {
+            "1": 0.2299,
+            "2": 0.2163,
+            "3": 0.1738,
+            "4": 0.1653,
+            "5": 0.1069,
+            "6": 0.1078
+          },
+          "best_setting": "1",
+          "best_prob": 0.2299,
+          "high_prob": 0.2147,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1112,
+          "category": "ノーマル",
+          "games": 1668,
+          "bb": 4,
+          "rb": 4,
+          "diff": -714,
+          "win": false,
+          "posterior": {
+            "1": 0.2184,
+            "2": 0.213,
+            "3": 0.1904,
+            "4": 0.1636,
+            "5": 0.1094,
+            "6": 0.1052
+          },
+          "best_setting": "1",
+          "best_prob": 0.2184,
+          "high_prob": 0.2146,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1188,
+          "category": "ノーマル",
+          "games": 505,
+          "bb": 2,
+          "rb": 0,
+          "diff": -95,
+          "win": false,
+          "posterior": {
+            "1": 0.2446,
+            "2": 0.2182,
+            "3": 0.1678,
+            "4": 0.1559,
+            "5": 0.1067,
+            "6": 0.1068
+          },
+          "best_setting": "1",
+          "best_prob": 0.2446,
+          "high_prob": 0.2135,
+          "below_min_games": true
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1158,
+          "category": "ノーマル",
+          "games": 1820,
+          "bb": 4,
+          "rb": 5,
+          "diff": -952,
+          "win": false,
+          "posterior": {
+            "1": 0.2185,
+            "2": 0.2119,
+            "3": 0.1975,
+            "4": 0.1593,
+            "5": 0.123,
+            "6": 0.0898
+          },
+          "best_setting": "1",
+          "best_prob": 0.2185,
+          "high_prob": 0.2128,
+          "below_min_games": true
+        },
+        {
+          "name": "キングハナハナ-30",
+          "number": 3172,
+          "category": "ノーマル",
+          "games": 1021,
+          "bb": 1,
+          "rb": 2,
+          "diff": -714,
+          "win": false,
+          "posterior": {
+            "1": 0.2499,
+            "2": 0.2139,
+            "3": 0.1794,
+            "4": 0.1452,
+            "5": 0.117,
+            "6": 0.0947
+          },
+          "best_setting": "1",
+          "best_prob": 0.2499,
+          "high_prob": 0.2116,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1114,
+          "category": "ノーマル",
+          "games": 1142,
+          "bb": 4,
+          "rb": 2,
+          "diff": -381,
+          "win": false,
+          "posterior": {
+            "1": 0.2352,
+            "2": 0.2188,
+            "3": 0.1762,
+            "4": 0.1612,
+            "5": 0.1046,
+            "6": 0.1039
+          },
+          "best_setting": "1",
+          "best_prob": 0.2352,
+          "high_prob": 0.2085,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1113,
+          "category": "ノーマル",
+          "games": 835,
+          "bb": 3,
+          "rb": 1,
+          "diff": -95,
+          "win": false,
+          "posterior": {
+            "1": 0.242,
+            "2": 0.2198,
+            "3": 0.1719,
+            "4": 0.158,
+            "5": 0.1044,
+            "6": 0.104
+          },
+          "best_setting": "1",
+          "best_prob": 0.242,
+          "high_prob": 0.2083,
+          "below_min_games": true
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1165,
+          "category": "ノーマル",
+          "games": 1771,
+          "bb": 7,
+          "rb": 4,
+          "diff": -95,
+          "win": false,
+          "posterior": {
+            "1": 0.2355,
+            "2": 0.2191,
+            "3": 0.1927,
+            "4": 0.1448,
+            "5": 0.1139,
+            "6": 0.0941
+          },
+          "best_setting": "1",
+          "best_prob": 0.2355,
+          "high_prob": 0.2079,
+          "below_min_games": true
+        },
+        {
+          "name": "ハッピージャグラーVIII",
+          "number": 1154,
+          "category": "ノーマル",
+          "games": 849,
+          "bb": 2,
+          "rb": 1,
+          "diff": -523,
+          "win": false,
+          "posterior": {
+            "1": 0.2457,
+            "2": 0.217,
+            "3": 0.1855,
+            "4": 0.1493,
+            "5": 0.1132,
+            "6": 0.0893
+          },
+          "best_setting": "1",
+          "best_prob": 0.2457,
+          "high_prob": 0.2025,
+          "below_min_games": true
+        },
+        {
+          "name": "キングハナハナ-30",
+          "number": 3173,
+          "category": "ノーマル",
+          "games": 1586,
+          "bb": 5,
+          "rb": 2,
+          "diff": -381,
+          "win": false,
+          "posterior": {
+            "1": 0.2536,
+            "2": 0.2177,
+            "3": 0.1818,
+            "4": 0.1449,
+            "5": 0.1136,
+            "6": 0.0883
+          },
+          "best_setting": "1",
+          "best_prob": 0.2536,
+          "high_prob": 0.2019,
+          "below_min_games": true
+        },
+        {
+          "name": "ケロット5",
+          "number": 3212,
+          "category": "BT",
+          "games": 919,
+          "bb": 2,
+          "rb": 1,
+          "diff": -714,
+          "win": false,
+          "posterior": {
+            "1": 0.2325,
+            "2": 0.2195,
+            "3": 0.1977,
+            "4": 0.1527,
+            "5": 0.1219,
+            "6": 0.0757
+          },
+          "best_setting": "1",
+          "best_prob": 0.2325,
+          "high_prob": 0.1976,
+          "below_min_games": true
+        },
+        {
+          "name": "ファンキージャグラー2",
+          "number": 1139,
+          "category": "ノーマル",
+          "games": 1672,
+          "bb": 6,
+          "rb": 3,
+          "diff": -285,
+          "win": false,
+          "posterior": {
+            "1": 0.2423,
+            "2": 0.2228,
+            "3": 0.1922,
+            "4": 0.1493,
+            "5": 0.1208,
+            "6": 0.0726
+          },
+          "best_setting": "1",
+          "best_prob": 0.2423,
+          "high_prob": 0.1934,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1184,
+          "category": "ノーマル",
+          "games": 1554,
+          "bb": 6,
+          "rb": 3,
+          "diff": -95,
+          "win": false,
+          "posterior": {
+            "1": 0.2412,
+            "2": 0.2261,
+            "3": 0.1775,
+            "4": 0.1631,
+            "5": 0.0961,
+            "6": 0.096
+          },
+          "best_setting": "1",
+          "best_prob": 0.2412,
+          "high_prob": 0.1921,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1193,
+          "category": "ノーマル",
+          "games": 1801,
+          "bb": 5,
+          "rb": 4,
+          "diff": -285,
+          "win": false,
+          "posterior": {
+            "1": 0.2357,
+            "2": 0.2244,
+            "3": 0.1872,
+            "4": 0.1609,
+            "5": 0.0974,
+            "6": 0.0943
+          },
+          "best_setting": "1",
+          "best_prob": 0.2357,
+          "high_prob": 0.1917,
+          "below_min_games": true
+        },
+        {
+          "name": "キングハナハナ-30",
+          "number": 3169,
+          "category": "ノーマル",
+          "games": 1424,
+          "bb": 3,
+          "rb": 2,
+          "diff": -571,
+          "win": false,
+          "posterior": {
+            "1": 0.2745,
+            "2": 0.225,
+            "3": 0.18,
+            "4": 0.1375,
+            "5": 0.1041,
+            "6": 0.0789
+          },
+          "best_setting": "1",
+          "best_prob": 0.2745,
+          "high_prob": 0.1831,
+          "below_min_games": true
+        },
+        {
+          "name": "ゴーゴージャグラー3",
+          "number": 1168,
+          "category": "ノーマル",
+          "games": 975,
+          "bb": 2,
+          "rb": 1,
+          "diff": -714,
+          "win": false,
+          "posterior": {
+            "1": 0.2592,
+            "2": 0.2293,
+            "3": 0.1919,
+            "4": 0.1369,
+            "5": 0.1033,
+            "6": 0.0794
+          },
+          "best_setting": "1",
+          "best_prob": 0.2592,
+          "high_prob": 0.1828,
+          "below_min_games": true
+        },
+        {
+          "name": "ケロット5",
+          "number": 3213,
+          "category": "BT",
+          "games": 1815,
+          "bb": 5,
+          "rb": 4,
+          "diff": -666,
+          "win": false,
+          "posterior": {
+            "1": 0.2369,
+            "2": 0.2247,
+            "3": 0.2042,
+            "4": 0.1519,
+            "5": 0.1181,
+            "6": 0.0641
+          },
+          "best_setting": "1",
+          "best_prob": 0.2369,
+          "high_prob": 0.1822,
+          "below_min_games": true
+        },
+        {
+          "name": "ジャグラーガールズ",
+          "number": 1146,
+          "category": "ノーマル",
+          "games": 1020,
+          "bb": 2,
+          "rb": 1,
+          "diff": -571,
+          "win": false,
+          "posterior": {
+            "1": 0.2808,
+            "2": 0.2381,
+            "3": 0.179,
+            "4": 0.1242,
+            "5": 0.1059,
+            "6": 0.072
+          },
+          "best_setting": "1",
+          "best_prob": 0.2808,
+          "high_prob": 0.1779,
+          "below_min_games": true
+        },
+        {
+          "name": "ファンキージャグラー2",
+          "number": 1143,
+          "category": "ノーマル",
+          "games": 1678,
+          "bb": 5,
+          "rb": 3,
+          "diff": -476,
+          "win": false,
+          "posterior": {
+            "1": 0.2556,
+            "2": 0.228,
+            "3": 0.194,
+            "4": 0.1463,
+            "5": 0.1138,
+            "6": 0.0623
+          },
+          "best_setting": "1",
+          "best_prob": 0.2556,
+          "high_prob": 0.1761,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1107,
+          "category": "ノーマル",
+          "games": 694,
+          "bb": 2,
+          "rb": 0,
+          "diff": -238,
+          "win": false,
+          "posterior": {
+            "1": 0.2804,
+            "2": 0.2375,
+            "3": 0.1655,
+            "4": 0.1451,
+            "5": 0.0862,
+            "6": 0.0853
+          },
+          "best_setting": "1",
+          "best_prob": 0.2804,
+          "high_prob": 0.1715,
+          "below_min_games": true
+        },
+        {
+          "name": "ハッピージャグラーVIII",
+          "number": 1151,
+          "category": "ノーマル",
+          "games": 977,
+          "bb": 4,
+          "rb": 0,
+          "diff": -285,
+          "win": false,
+          "posterior": {
+            "1": 0.2879,
+            "2": 0.2275,
+            "3": 0.1808,
+            "4": 0.1331,
+            "5": 0.096,
+            "6": 0.0747
+          },
+          "best_setting": "1",
+          "best_prob": 0.2879,
+          "high_prob": 0.1707,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1109,
+          "category": "ノーマル",
+          "games": 1025,
+          "bb": 2,
+          "rb": 1,
+          "diff": -762,
+          "win": false,
+          "posterior": {
+            "1": 0.2839,
+            "2": 0.2416,
+            "3": 0.1712,
+            "4": 0.1425,
+            "5": 0.0816,
+            "6": 0.0791
+          },
+          "best_setting": "1",
+          "best_prob": 0.2839,
+          "high_prob": 0.1608,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1135,
+          "category": "ノーマル",
+          "games": 1408,
+          "bb": 4,
+          "rb": 2,
+          "diff": -571,
+          "win": false,
+          "posterior": {
+            "1": 0.2841,
+            "2": 0.2456,
+            "3": 0.1723,
+            "4": 0.1453,
+            "5": 0.0772,
+            "6": 0.0755
+          },
+          "best_setting": "1",
+          "best_prob": 0.2841,
+          "high_prob": 0.1527,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1103,
+          "category": "ノーマル",
+          "games": 835,
+          "bb": 3,
+          "rb": 0,
+          "diff": -238,
+          "win": false,
+          "posterior": {
+            "1": 0.3008,
+            "2": 0.2481,
+            "3": 0.1607,
+            "4": 0.1405,
+            "5": 0.0751,
+            "6": 0.0748
+          },
+          "best_setting": "1",
+          "best_prob": 0.3008,
+          "high_prob": 0.1499,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1129,
+          "category": "ノーマル",
+          "games": 1428,
+          "bb": 4,
+          "rb": 2,
+          "diff": -523,
+          "win": false,
+          "posterior": {
+            "1": 0.2878,
+            "2": 0.2475,
+            "3": 0.1718,
+            "4": 0.144,
+            "5": 0.0754,
+            "6": 0.0736
+          },
+          "best_setting": "1",
+          "best_prob": 0.2878,
+          "high_prob": 0.1489,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1181,
+          "category": "ノーマル",
+          "games": 1712,
+          "bb": 4,
+          "rb": 3,
+          "diff": -666,
+          "win": false,
+          "posterior": {
+            "1": 0.2822,
+            "2": 0.247,
+            "3": 0.1787,
+            "4": 0.1442,
+            "5": 0.0754,
+            "6": 0.0724
+          },
+          "best_setting": "1",
+          "best_prob": 0.2822,
+          "high_prob": 0.1478,
+          "below_min_games": true
+        },
+        {
+          "name": "ハッピージャグラーVIII",
+          "number": 1152,
+          "category": "ノーマル",
+          "games": 1960,
+          "bb": 7,
+          "rb": 3,
+          "diff": -476,
+          "win": false,
+          "posterior": {
+            "1": 0.2922,
+            "2": 0.2385,
+            "3": 0.1886,
+            "4": 0.1334,
+            "5": 0.087,
+            "6": 0.0602
+          },
+          "best_setting": "1",
+          "best_prob": 0.2922,
+          "high_prob": 0.1472,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1172,
+          "category": "ノーマル",
+          "games": 1130,
+          "bb": 3,
+          "rb": 1,
+          "diff": -476,
+          "win": false,
+          "posterior": {
+            "1": 0.2972,
+            "2": 0.2488,
+            "3": 0.167,
+            "4": 0.1401,
+            "5": 0.0742,
+            "6": 0.0726
+          },
+          "best_setting": "1",
+          "best_prob": 0.2972,
+          "high_prob": 0.1468,
+          "below_min_games": true
+        },
+        {
+          "name": "ファンキージャグラー2",
+          "number": 1141,
+          "category": "ノーマル",
+          "games": 1074,
+          "bb": 3,
+          "rb": 0,
+          "diff": -666,
+          "win": false,
+          "posterior": {
+            "1": 0.3141,
+            "2": 0.2502,
+            "3": 0.1835,
+            "4": 0.1196,
+            "5": 0.0873,
+            "6": 0.0452
+          },
+          "best_setting": "1",
+          "best_prob": 0.3141,
+          "high_prob": 0.1325,
+          "below_min_games": true
+        },
+        {
+          "name": "マイジャグラーⅥ",
+          "number": 1211,
+          "category": "ノーマル",
+          "games": 1984,
+          "bb": 5,
+          "rb": 3,
+          "diff": -809,
+          "win": false,
+          "posterior": {
+            "1": 0.3283,
+            "2": 0.2853,
+            "3": 0.194,
+            "4": 0.1041,
+            "5": 0.0639,
+            "6": 0.0244
+          },
+          "best_setting": "1",
+          "best_prob": 0.3283,
+          "high_prob": 0.0883,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1104,
+          "category": "ノーマル",
+          "games": 1673,
+          "bb": 7,
+          "rb": 1,
+          "diff": -238,
+          "win": false,
+          "posterior": {
+            "1": 0.3719,
+            "2": 0.2819,
+            "3": 0.1426,
+            "4": 0.1192,
+            "5": 0.042,
+            "6": 0.0423
+          },
+          "best_setting": "1",
+          "best_prob": 0.3719,
+          "high_prob": 0.0843,
+          "below_min_games": true
+        },
+        {
+          "name": "ネオアイムジャグラーEX",
+          "number": 1126,
+          "category": "ノーマル",
+          "games": 1337,
+          "bb": 4,
+          "rb": 0,
+          "diff": -666,
+          "win": false,
+          "posterior": {
+            "1": 0.3877,
+            "2": 0.282,
+            "3": 0.1407,
+            "4": 0.1098,
+            "5": 0.0403,
+            "6": 0.0395
+          },
+          "best_setting": "1",
+          "best_prob": 0.3877,
+          "high_prob": 0.0798,
+          "below_min_games": true
+        },
+        {
+          "name": "ニューキングハナハナV‐30",
+          "number": 3177,
+          "category": "BT",
+          "games": 1811,
+          "bb": 4,
+          "rb": 5,
+          "diff": -904,
+          "win": false,
+          "posterior": {
+            "1": 0.2548,
+            "2": 0.2565,
+            "3": 0.2524,
+            "4": 0.2363
+          },
+          "best_setting": "2",
+          "best_prob": 0.2565,
+          "high_prob": 0,
+          "below_min_games": true
+        },
+        {
+          "name": "ニューキングハナハナV‐30",
+          "number": 3178,
+          "category": "BT",
+          "games": 1070,
+          "bb": 2,
+          "rb": 1,
+          "diff": -714,
+          "win": false,
+          "posterior": {
+            "1": 0.3027,
+            "2": 0.2719,
+            "3": 0.2348,
+            "4": 0.1906
+          },
+          "best_setting": "1",
+          "best_prob": 0.3027,
+          "high_prob": 0,
+          "below_min_games": true
+        },
+        {
+          "name": "ニューキングハナハナV‐30",
+          "number": 3179,
+          "category": "BT",
+          "games": 1099,
+          "bb": 2,
+          "rb": 1,
+          "diff": -762,
+          "win": false,
+          "posterior": {
+            "1": 0.3055,
+            "2": 0.2728,
+            "3": 0.2338,
+            "4": 0.1879
+          },
+          "best_setting": "1",
+          "best_prob": 0.3055,
+          "high_prob": 0,
+          "below_min_games": true
+        },
+        {
+          "name": "ニューキングハナハナV‐30",
+          "number": 3181,
+          "category": "BT",
+          "games": 1510,
+          "bb": 2,
+          "rb": 3,
+          "diff": -1142,
+          "win": false,
+          "posterior": {
+            "1": 0.2979,
+            "2": 0.2719,
+            "3": 0.2376,
+            "4": 0.1927
+          },
+          "best_setting": "1",
+          "best_prob": 0.2979,
+          "high_prob": 0,
+          "below_min_games": true
+        }
+      ]
+    },
+    "narabi": {
+      "blocks": [
+        {
+          "start": 3139,
+          "section": "3133-3143",
+          "mean_diff": 2298,
+          "mean_games": 5587.2,
+          "games_ratio": 1.676,
+          "win_rate": 0.75,
+          "segments": [
+            "AT等"
+          ],
+          "names": [
+            "アレックス ブライト",
+            "不二子BT"
+          ]
+        },
+        {
+          "start": 3162,
+          "section": "3155-3165",
+          "mean_diff": 4845.5,
+          "mean_games": 2800.2,
+          "games_ratio": 0.84,
+          "win_rate": 1.0,
+          "segments": [
+            "AT等"
+          ],
+          "names": [
+            "沖ドキ!BLACK"
+          ]
+        }
+      ],
+      "count": 2
+    }
+  },
+  "is_event_day": false,
+  "event": null
 }
