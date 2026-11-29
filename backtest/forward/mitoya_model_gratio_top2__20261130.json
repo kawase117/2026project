@@ -1,0 +1,50 @@
+{
+  "rule_id": "mitoya_model_gratio_top2",
+  "hall": "みとや大森町店",
+  "freeze_hash": "a0f5b81a53a8e24b",
+  "target_date": "20261130",
+  "data_asof": "20261128",
+  "data_lag_days": 2,
+  "lookback_window": [
+    "2026-11-09",
+    "2026-11-30"
+  ],
+  "score": "hist_model_gratio_mean_diff",
+  "selection_unit": "machine_model",
+  "success_criterion": "フォワード20エントリー日を経過した時点で、指名機種全台の総和ベースedge（対ホール全体同日平均、diff_coins_normalized）の平均が正であり、95%CI(block7)下限が0を上回ること。満たさなければ破棄する。判定はフォワードテストのみで行い、バックテスト数値は採否根拠にしない。",
+  "is_dry_run": false,
+  "models": [
+    {
+      "machine_name": "ディスクアップ ULTRAREMIX",
+      "score": 640.188515,
+      "history_rows": 20,
+      "machines": [
+        745
+      ]
+    },
+    {
+      "machine_name": "邪神ちゃんドロップキック",
+      "score": 507.006608,
+      "history_rows": 16,
+      "machines": [
+        756
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "machine_number": 745,
+      "machine_name": "ディスクアップ ULTRAREMIX",
+      "score": 640.188515,
+      "history_days": 20
+    },
+    {
+      "machine_number": 756,
+      "machine_name": "邪神ちゃんドロップキック",
+      "score": 507.006608,
+      "history_days": 16
+    }
+  ],
+  "result": null,
+  "plan_digest": "6e11416e83f1fd44"
+}

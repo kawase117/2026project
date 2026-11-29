@@ -1,0 +1,38 @@
+{
+  "rule_id": "mitoya_at_eventdd_histdiff_top3",
+  "hall": "みとや大森町店",
+  "freeze_hash": "e99d60338347d27e",
+  "target_date": "20261130",
+  "data_asof": "20261128",
+  "data_lag_days": 2,
+  "lookback_window": [
+    "2026-10-31",
+    "2026-11-30"
+  ],
+  "score": "hist_mean_diff",
+  "selection_unit": "machine",
+  "success_criterion": "【重要】AT一般×イベントDD という組み合わせは 2026-07-27 に同じデータを見て発見したものであり、バックテストは in-sample である。数値を採否根拠にしてはならない。判定はフォワードのみ。フォワード20エントリー日を経過した時点で edge 平均が +200枚/台 以上かつ 95%CI 下限 > 0 であること。満たさなければ破棄し、みとやのAT系スコアの派生はこの1本で打ち止めとする。なお 2026-05 の店長交代以降のイベントDD日は実測21日しかなく、レジーム再変化の可能性は常に残る。",
+  "is_dry_run": false,
+  "picks": [
+    {
+      "machine_number": 502,
+      "machine_name": "ソードアート・オンラインII",
+      "score": 1827.769231,
+      "history_days": 13
+    },
+    {
+      "machine_number": 757,
+      "machine_name": "ゾンビランドサガ",
+      "score": 1587.333333,
+      "history_days": 12
+    },
+    {
+      "machine_number": 693,
+      "machine_name": "南国育ち SPECIAL",
+      "score": 1586.333333,
+      "history_days": 12
+    }
+  ],
+  "result": null,
+  "plan_digest": "531a9f9efb556da1"
+}

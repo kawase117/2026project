@@ -1,0 +1,120 @@
+{
+  "rule_id": "kamata1_model_term60_top3",
+  "hall": "マルハンメガシティ2000-蒲田1",
+  "freeze_hash": "bb185b622fae47b2",
+  "target_date": "20261130",
+  "data_asof": "20261128",
+  "data_lag_days": 2,
+  "lookback_window": [
+    "2026-10-01",
+    "2026-11-30"
+  ],
+  "score": "hist_model_mean_edge",
+  "selection_unit": "machine_model",
+  "success_criterion": "判定はフォワードのみ。30エントリー日を経過した時点で edge 平均が +60枚/台 以上、かつ7日ブロックbootstrapの95%CI下限 > 0 であること。過去日の推定は60日窓で +187 枚（当ホール）なので、その半分は取れて然るべき。下回れば『タームで持続する』という主張を当ホールについて棄却し、月次機種選択の派生はこの1本で打ち止めとする。",
+  "is_dry_run": false,
+  "models": [
+    {
+      "machine_name": "ゴッドイーター リザレクション",
+      "score": 569.807404,
+      "history_rows": 49,
+      "machines": [
+        2416,
+        2417,
+        2418
+      ]
+    },
+    {
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 413.139386,
+      "history_rows": 77,
+      "machines": [
+        2025,
+        2026,
+        2027,
+        2028
+      ]
+    },
+    {
+      "machine_name": "新鬼武者3",
+      "score": 316.757365,
+      "history_rows": 186,
+      "machines": [
+        2265,
+        2266,
+        2267,
+        2268
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "machine_number": 2416,
+      "machine_name": "ゴッドイーター リザレクション",
+      "score": 569.807404,
+      "history_days": 49
+    },
+    {
+      "machine_number": 2417,
+      "machine_name": "ゴッドイーター リザレクション",
+      "score": 569.807404,
+      "history_days": 49
+    },
+    {
+      "machine_number": 2418,
+      "machine_name": "ゴッドイーター リザレクション",
+      "score": 569.807404,
+      "history_days": 49
+    },
+    {
+      "machine_number": 2025,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 413.139386,
+      "history_days": 77
+    },
+    {
+      "machine_number": 2026,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 413.139386,
+      "history_days": 77
+    },
+    {
+      "machine_number": 2027,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 413.139386,
+      "history_days": 77
+    },
+    {
+      "machine_number": 2028,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 413.139386,
+      "history_days": 77
+    },
+    {
+      "machine_number": 2265,
+      "machine_name": "新鬼武者3",
+      "score": 316.757365,
+      "history_days": 186
+    },
+    {
+      "machine_number": 2266,
+      "machine_name": "新鬼武者3",
+      "score": 316.757365,
+      "history_days": 186
+    },
+    {
+      "machine_number": 2267,
+      "machine_name": "新鬼武者3",
+      "score": 316.757365,
+      "history_days": 186
+    },
+    {
+      "machine_number": 2268,
+      "machine_name": "新鬼武者3",
+      "score": 316.757365,
+      "history_days": 186
+    }
+  ],
+  "result": null,
+  "plan_digest": "350a72553a1cc815"
+}

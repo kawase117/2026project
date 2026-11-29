@@ -1,0 +1,99 @@
+{
+  "rule_id": "k7_monday_model_gratio_top2",
+  "hall": "マルハンメガシティ2000-蒲田7",
+  "freeze_hash": "678fec8decdec048",
+  "target_date": "20261130",
+  "data_asof": "20261128",
+  "data_lag_days": 2,
+  "lookback_window": [
+    "2026-10-31",
+    "2026-11-30"
+  ],
+  "score": "hist_model_gratio_mean_diff",
+  "selection_unit": "machine_model",
+  "success_criterion": "フォワードで月曜20エントリー日を経過した時点で、picks の平均差枚が同日ホール平均に対して +300枚/台 以上、かつ 95%CI 下限 > 0 であること。満たさなければ破棄し、蒲田7の曜日仕掛けを機種粒度で狙う路線はこの1本で打ち止めとする。バックテストの結果は採否根拠にしない（in-sample。曜日の指定は instinct 由来で事後発見ではないが、score と top_n の組み合わせは今回初めて決めたので in-sample 評価は甘い方向に歪む）。",
+  "is_dry_run": false,
+  "models": [
+    {
+      "machine_name": "痛いのは嫌なので防御力に極振りしたいと思います。",
+      "score": 403.157139,
+      "history_rows": 93,
+      "machines": [
+        2269,
+        2270,
+        2271,
+        2272
+      ]
+    },
+    {
+      "machine_name": "戦国乙女4 戦乱に閃く炯眼の軍師",
+      "score": 397.613238,
+      "history_rows": 88,
+      "machines": [
+        2191,
+        2192,
+        2193,
+        2194,
+        2195
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "machine_number": 2269,
+      "machine_name": "痛いのは嫌なので防御力に極振りしたいと思います。",
+      "score": 403.157139,
+      "history_days": 93
+    },
+    {
+      "machine_number": 2270,
+      "machine_name": "痛いのは嫌なので防御力に極振りしたいと思います。",
+      "score": 403.157139,
+      "history_days": 93
+    },
+    {
+      "machine_number": 2271,
+      "machine_name": "痛いのは嫌なので防御力に極振りしたいと思います。",
+      "score": 403.157139,
+      "history_days": 93
+    },
+    {
+      "machine_number": 2272,
+      "machine_name": "痛いのは嫌なので防御力に極振りしたいと思います。",
+      "score": 403.157139,
+      "history_days": 93
+    },
+    {
+      "machine_number": 2191,
+      "machine_name": "戦国乙女4 戦乱に閃く炯眼の軍師",
+      "score": 397.613238,
+      "history_days": 88
+    },
+    {
+      "machine_number": 2192,
+      "machine_name": "戦国乙女4 戦乱に閃く炯眼の軍師",
+      "score": 397.613238,
+      "history_days": 88
+    },
+    {
+      "machine_number": 2193,
+      "machine_name": "戦国乙女4 戦乱に閃く炯眼の軍師",
+      "score": 397.613238,
+      "history_days": 88
+    },
+    {
+      "machine_number": 2194,
+      "machine_name": "戦国乙女4 戦乱に閃く炯眼の軍師",
+      "score": 397.613238,
+      "history_days": 88
+    },
+    {
+      "machine_number": 2195,
+      "machine_name": "戦国乙女4 戦乱に閃く炯眼の軍師",
+      "score": 397.613238,
+      "history_days": 88
+    }
+  ],
+  "result": null,
+  "plan_digest": "ee8f09e3fc1f6646"
+}
