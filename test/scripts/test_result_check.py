@@ -164,6 +164,18 @@ def test_default_days_are_two_and_one_days_before():
     assert rc.default_days("20261030") == ["20261028", "20261029"]
 
 
+def test_retraction_comment_lets_the_same_state_be_written_again(env):
+    reviews = env["tmp"] / "reviews"
+    found = _waiting()
+    lines = rc.render(found, [], "t")
+    path = rc.append(found, lines, reviews)
+    with path.open("a", encoding="utf-8") as fh:
+        fh.write("\n%s\n上の節は無効。\n" % rc.retract_marker(found))
+    assert rc.append(found, lines, reviews) == path  # 打ち消した後は同じ目印でも書ける
+    assert rc.append(found, lines, reviews) is None  # 書き直した節は二度書かない
+    assert path.read_text(encoding="utf-8").count("## 結果ツイートとの照合") == 2
+
+
 # --- 当日分がホールDBに無い日は保留する ---
 
 

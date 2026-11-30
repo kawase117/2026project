@@ -559,7 +559,10 @@ def build_announce_rows(announcements: list[dict]) -> list[Row]:
 
 
 def load_result_checks(path: Path = RESULT_CHECKS, since: str | None = None) -> list[dict]:
-    """照合の記録。同じ (ホール, 営業日) は最後の記録だけを使う(結果が後から増えると追記されるため)。"""
+    """照合の記録。同じ (ホール, 営業日) は最後の記録だけを使う(結果が後から増えると追記されるため)。
+
+    status が retracted の行は、それより前の記録を打ち消す(誤記録は消さずに追記で訂正する)。
+    """
     if not path.exists():
         return []
     latest: dict[tuple[str, str], dict] = {}
@@ -567,6 +570,9 @@ def load_result_checks(path: Path = RESULT_CHECKS, since: str | None = None) -> 
         if not line.strip():
             continue
         rec = json.loads(line)
+        if rec.get("status") == "retracted":
+            latest.pop((rec["hall"], rec["business_date"]), None)
+            continue
         if rec.get("status") != "linked" or (since and rec["business_date"] < since):
             continue
         latest[(rec["hall"], rec["business_date"])] = rec

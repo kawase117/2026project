@@ -354,8 +354,13 @@ def marker(found: dict) -> str:
     return "<!-- resultcheck:%s:%s:%s:%d -->" % (found["hall"], found["day"], found["status"], len(found["units"]))
 
 
+def retract_marker(found: dict) -> str:
+    """誤った節を追記で打ち消す目印。同じファイルでこれより前にある同じ状態の節は、書いていない扱いにする。"""
+    return marker(found).replace("<!-- resultcheck:", "<!-- resultcheck-retract:")
+
+
 def append(found: dict, lines: list[str], reviews_dir: Path = REVIEWS) -> Path | None:
-    """答え合わせへ追記する。同じ状態(同じ台数)は二度書かない。"""
+    """答え合わせへ追記する。同じ状態(同じ台数)は二度書かない(打ち消した節は除く)。"""
     ds = found["day"]
     dashed = "%s-%s-%s" % (ds[:4], ds[4:6], ds[6:])
     main = reviews_dir / ("%s-answercheck.md" % dashed)
@@ -363,8 +368,11 @@ def append(found: dict, lines: list[str], reviews_dir: Path = REVIEWS) -> Path |
     main_text = main.read_text(encoding="utf-8") if main.exists() else ""
     target = main if main_text and AUTO_DOC_MARK not in main_text[:400] else side
     mark = marker(found)
-    if any(p.exists() and mark in p.read_text(encoding="utf-8") for p in (main, side)):
-        return None
+    retract = retract_marker(found)
+    for p in (main, side):
+        text = p.read_text(encoding="utf-8") if p.exists() else ""
+        if text.rfind(mark) > text.rfind(retract):
+            return None
     block = "\n".join([lines[0], "", mark, "", *lines[2:]]) + "\n"
     reviews_dir.mkdir(parents=True, exist_ok=True)
     fresh = not target.exists()

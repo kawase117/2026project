@@ -226,6 +226,19 @@ def test_bh_monotone_and_skips_none():
     assert q[0] <= q[3] <= q[1]
 
 
+def test_load_result_checks_drops_retracted_record_until_rechecked(tmp_path):
+    path = tmp_path / "RESULT_CHECKS.jsonl"
+    linked = {"hall": "H", "business_date": "20261027", "status": "linked", "scores": {}}
+    retracted = dict(linked, status="retracted")
+
+    def load(*recs):
+        path.write_text("".join(json.dumps(r) + "\n" for r in recs), encoding="utf-8")
+        return scoreboard.load_result_checks(path)
+
+    assert load(linked, retracted) == []  # 打ち消した記録は使わない
+    assert load(linked, retracted, linked) == [linked]  # 再照合の記録は使う
+
+
 def test_result_check_rows_use_base_rate_and_latest_record(tmp_path):
     path = tmp_path / "RESULT_CHECKS.jsonl"
     recs = [
