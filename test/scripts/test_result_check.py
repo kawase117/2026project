@@ -114,7 +114,7 @@ def _waiting(hall=HALL):
         "units": {},
         "models": {},
         "rejected_images": [],
-        "day_units": {},
+        "day_units": {1: "A"},  # 当日分はDBにあり、結果ツイートだけが無い
     }
 
 
@@ -162,3 +162,97 @@ def test_run_writes_log_and_skips_non_event_waiting(env):
 
 def test_default_days_are_two_and_one_days_before():
     assert rc.default_days("20261030") == ["20261028", "20261029"]
+
+
+# --- 当日分がホールDBに無い日は保留する ---
+
+
+def _run(env, halls, days=(DAY,), collect_fn=None, **kwargs):
+    return rc.run(
+        list(days),
+        reviews_dir=env["tmp"] / "reviews",
+        log_path=env["tmp"] / "RESULT_CHECKS.jsonl",
+        collect_fn=collect_fn or (lambda h, d: _collect(env)),
+        halls_fn=lambda d: dict(halls) if d == DAY else {},
+        picks_fn=lambda d, k: [("人の予測", {"units": [1101]})],
+        **kwargs,
+    )
+
+
+def _drop_day(env):
+    con = sqlite3.connect(env["db_dir"] / ("%s.db" % HALL))
+    rows = con.execute("select * from machine_detailed_results").fetchall()
+    con.execute("delete from machine_detailed_results")
+    con.commit()
+    con.close()
+    return rows
+
+
+def _restore_day(env, rows):
+    con = sqlite3.connect(env["db_dir"] / ("%s.db" % HALL))
+    con.executemany("insert into machine_detailed_results values (?,?,?)", rows)
+    con.commit()
+    con.close()
+
+
+def _pending(env):
+    return rc.load_pending(env["tmp"] / "RESULT_CHECKS_PENDING.json")
+
+
+def test_collect_without_day_units_is_pending_even_with_report(env):
+    _drop_day(env)
+    found = _collect(env)
+    assert found["status"] == "pending"
+    assert found["units"] == {} and found["models"] == {}
+    assert found["rejected_images"] == []  # 判定できない画像を「別ホールの疑い」にしない
+
+
+@pytest.mark.parametrize("is_event", [True, False])
+def test_run_holds_day_missing_from_db_without_append_or_score(env, is_event):
+    _drop_day(env)
+    msgs = _run(env, {HALL: is_event})
+    assert len(msgs) == 1 and "保留" in msgs[0]
+    assert not (env["tmp"] / "reviews").exists()
+    assert not (env["tmp"] / "RESULT_CHECKS.jsonl").exists()
+    assert _pending(env) == [(DAY, HALL)]
+    _run(env, {HALL: is_event})
+    assert _pending(env) == [(DAY, HALL)]  # 二重に積まない
+
+
+def test_run_rechecks_pending_day_outside_default_days_after_import(env):
+    rows = _drop_day(env)
+    _run(env, {HALL: True})
+    _run(env, {HALL: True}, days=["20261105"])  # 既定の2日を過ぎても未取り込みなら残る
+    assert _pending(env) == [(DAY, HALL)]
+
+    _restore_day(env, rows)
+    msgs = _run(env, {HALL: True}, days=["20261106"])
+    assert len(msgs) == 1 and msgs[0].startswith("追記 %s %s" % (DAY, HALL))
+    rec = json.loads((env["tmp"] / "RESULT_CHECKS.jsonl").read_text(encoding="utf-8"))
+    assert rec["business_date"] == DAY and rec["result_units"]
+    assert _pending(env) == []
+
+
+def test_run_rechecks_only_the_pending_hall(env):
+    rc.save_pending(env["tmp"] / "RESULT_CHECKS_PENDING.json", [(DAY, HALL)])
+    seen = []
+
+    def collect_fn(h, d):
+        seen.append((d, h))
+        return _collect(env)
+
+    _run(env, {HALL: True, "X": True}, days=["20261106"], collect_fn=collect_fn)
+    assert seen == [(DAY, HALL)]
+
+
+def test_dry_run_and_explicit_days_do_not_touch_pending(env):
+    path = env["tmp"] / "RESULT_CHECKS_PENDING.json"
+    _drop_day(env)
+    msgs = _run(env, {HALL: True}, dry_run=True)
+    assert "保留" in msgs[0] and not path.exists()
+
+    rc.save_pending(path, [("20261001", HALL)])
+    seen = []
+    _run(env, {HALL: True}, collect_fn=lambda h, d: seen.append(d) or _collect(env), retry_pending=False)
+    assert seen == [DAY]  # --days 指定は指定した日だけを見る
+    assert rc.load_pending(path) == [("20261001", HALL), (DAY, HALL)]

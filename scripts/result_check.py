@@ -15,12 +15,14 @@
     4. 前日・前々日の答え合わせに「結果ツイートとの照合」節を追記する。イベント日なのに結果がまだなら
        「結果ツイート未着(waiting)」と書く(黙って省略しない)。人手の文書は末尾へ、自動下書きの日は
        `<日付>-answercheck-addendum.md` へ(自動下書きは朝に作り直されるため)。
+    5. 当日分がホールDBに無い日(取り込み前・取得失敗)は、台番号を照らせないので採点も追記もせず、
+       `RESULT_CHECKS_PENDING.json` に積む。前日・前々日を過ぎても毎朝見直し、DBに入った回に照合して外す。
 
 結果の台は「発信者が結果として挙げた台」で、ホールの公表とは限らない。的中の数は参考で、設定の確定ではない。
 
 使い方:
     venv\\Scripts\\python.exe scripts\\result_check.py --days 20261026 20261027 --dry-run
-    venv\\Scripts\\python.exe scripts\\result_check.py                 # 前日・前々日(朝の処理と同じ)
+    venv\\Scripts\\python.exe scripts\\result_check.py                 # 前日・前々日と保留中の日(朝の処理と同じ)
 """
 
 from __future__ import annotations
@@ -49,6 +51,9 @@ STATE_DB = Path(event_days.STATE_DB)
 EVENT_LEDGER = Path(event_days.LEDGER)
 # 照合のたびに1行。採点表(scoreboard)が台単位の的中を別系列として読むための記録。
 CHECK_LOG = ROOT / "document" / "registry" / "RESULT_CHECKS.jsonl"
+
+# 保留中の (営業日, ホール)。CHECK_LOG と同じフォルダに置く。
+PENDING_NAME = "RESULT_CHECKS_PENDING.json"
 
 MIN_IMAGE_NUMBERS = 3
 MIN_EXIST_RATE = 0.8
@@ -115,9 +120,20 @@ def _report_source(con: sqlite3.Connection, report_id: str) -> str:
 def collect(
     hall: str, day: str, analysis_db: Path = ANALYSIS_DB, state_db: Path = STATE_DB, db_dir: Path = DB_DIR
 ) -> dict:
-    """営業日・ホールの結果発表と、結果の台番号を集める。"""
-    reports, candidates = event_days._result_data(str(analysis_db), str(state_db), hall, day)
+    """営業日・ホールの結果発表と、結果の台番号を集める。当日分がDBに無ければ status は pending。"""
     units = day_units(hall, day, db_dir)
+    if not units:
+        return {
+            "hall": hall,
+            "day": day,
+            "status": "pending",
+            "sources": [],
+            "units": {},
+            "models": {},
+            "rejected_images": [],
+            "day_units": {},
+        }
+    reports, candidates = event_days._result_data(str(analysis_db), str(state_db), hall, day)
     names = sorted(set(units.values()))
     result_units: dict[int, set[str]] = {}
     result_models: dict[str, set[str]] = {}  # {DBの機種名: {粒度}}
@@ -387,6 +403,21 @@ def lines_for_facts(hall: str, day: str) -> list[str]:
     return ["#### 結果ツイートの台(機械照合。発信者の結果でホール公表とは限らない)", "", *body[2:]]
 
 
+def load_pending(path: Path) -> list[tuple[str, str]]:
+    """保留中の (営業日, ホール)。壊れていれば例外にする(黙って空にすると保留日が漏れる)。"""
+    if not path.exists():
+        return []
+    return [(r["business_date"], r["hall"]) for r in json.loads(path.read_text(encoding="utf-8"))]
+
+
+def save_pending(path: Path, pairs) -> None:
+    rows = [{"business_date": d, "hall": h} for d, h in sorted(set(pairs))]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    tmp.replace(path)
+
+
 def run(
     days: list[str],
     dry_run: bool = False,
@@ -395,36 +426,57 @@ def run(
     collect_fn=collect,
     halls_fn=halls_for,
     picks_fn=frozen_picks,
+    retry_pending: bool = True,
 ) -> list[str]:
+    """days の全対象ホールを照合する。retry_pending なら、過去に保留した (営業日, ホール) も見直す。"""
     checked_at = datetime.now(JST).isoformat(timespec="seconds")
     msgs = []
-    for day in days:
-        for hall, is_event in sorted(halls_fn(day).items()):
-            found = collect_fn(hall, day)
-            if found["status"] != "linked" and not is_event:
-                continue  # イベントの無い日の未着は書かない(毎日全ホールの「未着」で埋まるため)
+    pending_path = log_path.with_name(PENDING_NAME)
+    pending = set(load_pending(pending_path))
+    targets = {(day, hall) for day in days for hall in halls_fn(day)}
+    if retry_pending:
+        targets |= pending
+    for day, hall in sorted(targets):
+        is_event = halls_fn(day).get(hall, False)
+        found = collect_fn(hall, day)
+        if not found["day_units"]:
+            # 台番号を照らせないので、結果の有無もイベントかどうかも問わず保留する
+            msgs.append("保留 %s %s(当日分がホールDBに無い。取り込み後に照合する)" % (day, hall))
+            if not dry_run and (day, hall) not in pending:
+                pending.add((day, hall))
+                save_pending(pending_path, pending)
+            continue
+        # イベントの無い日の未着は書かない(毎日全ホールの「未着」で埋まるため)
+        if found["status"] == "linked" or is_event:
             scored = [(label, score_picks(found, p)) for label, p in picks_fn(day, HALL_KEY.get(hall, hall))]
             lines = render(found, scored, checked_at)
             if dry_run:
                 msgs.append("\n".join(lines))
-                continue
-            path = append(found, lines, reviews_dir)
-            if path is None:
-                continue
-            msgs.append("追記 %s %s → %s" % (day, hall, path.name))
-            rec = {
-                "checked_at": checked_at,
-                "hall": hall,
-                "business_date": day,
-                "status": found["status"],
-                "result_units": sorted(found["units"]),
-                "sources": [s["handle"] for s in found["sources"]],
-                "scores": dict(scored),
-            }
-            log_path.parent.mkdir(parents=True, exist_ok=True)
-            with log_path.open("a", encoding="utf-8") as fh:
-                fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            else:
+                path = append(found, lines, reviews_dir)
+                if path is not None:
+                    msgs.append("追記 %s %s → %s" % (day, hall, path.name))
+                    _log_check(log_path, found, scored, checked_at)
+        # 追記と記録が終わってから外す(途中で失敗したら次の朝にもう一度見る)
+        if not dry_run and (day, hall) in pending:
+            pending.discard((day, hall))
+            save_pending(pending_path, pending)
     return msgs
+
+
+def _log_check(log_path: Path, found: dict, scored: list[tuple[str, dict]], checked_at: str) -> None:
+    rec = {
+        "checked_at": checked_at,
+        "hall": found["hall"],
+        "business_date": found["day"],
+        "status": found["status"],
+        "result_units": sorted(found["units"]),
+        "sources": [s["handle"] for s in found["sources"]],
+        "scores": dict(scored),
+    }
+    log_path.parent.mkdir(parents=True, exist_ok=True)
+    with log_path.open("a", encoding="utf-8") as fh:
+        fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
 
 
 def default_days(today: str) -> list[str]:
@@ -434,11 +486,12 @@ def default_days(today: str) -> list[str]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--days", nargs="*", help="YYYYMMDD(省略時は前日・前々日)")
+    parser.add_argument("--days", nargs="*", help="YYYYMMDD(省略時は前日・前々日と、保留中の日)")
     parser.add_argument("--today", default=datetime.now(JST).strftime("%Y%m%d"))
     parser.add_argument("--dry-run", action="store_true", help="追記せず、書く内容を表示する")
     args = parser.parse_args(argv)
-    for m in run(args.days or default_days(args.today), dry_run=args.dry_run):
+    days = args.days or default_days(args.today)
+    for m in run(days, dry_run=args.dry_run, retry_pending=not args.days):
         print(m)
     return 0
 
