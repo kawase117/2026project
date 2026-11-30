@@ -1,0 +1,38 @@
+{
+  "rule_id": "k7_at_histdiff_ex2026_top3",
+  "hall": "マルハンメガシティ2000-蒲田7",
+  "freeze_hash": "c8c26c0fb1179bcb",
+  "target_date": "20261201",
+  "data_asof": "20261128",
+  "data_lag_days": 3,
+  "lookback_window": [
+    "2026-11-01",
+    "2026-12-01"
+  ],
+  "score": "hist_mean_diff",
+  "selection_unit": "machine",
+  "success_criterion": "判定はフォワードのみ。フォワード30エントリー日を経過した時点で edge 平均が +300枚/台 以上かつ 95%CI 下限 > 0 であること。満たさなければ『AT履歴差枚による台選択』は破棄し、AT系スコアの派生はこの1本で打ち止めとする（元ルールの success_criterion をそのまま引き継ぐ。除外以外は一切変えていない）。",
+  "is_dry_run": false,
+  "picks": [
+    {
+      "machine_number": 3099,
+      "machine_name": "革命機ヴァルヴレイヴ2",
+      "score": 3518.518519,
+      "history_days": 27
+    },
+    {
+      "machine_number": 3107,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 2547.826087,
+      "history_days": 23
+    },
+    {
+      "machine_number": 2262,
+      "machine_name": "スマスロ北斗の拳",
+      "score": 1969.230769,
+      "history_days": 13
+    }
+  ],
+  "result": null,
+  "plan_digest": "1fcd2d06fad1061e"
+}
