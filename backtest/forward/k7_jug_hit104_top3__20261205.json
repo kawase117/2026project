@@ -1,0 +1,38 @@
+{
+  "rule_id": "k7_jug_hit104_top3",
+  "hall": "マルハンメガシティ2000-蒲田7",
+  "freeze_hash": "da834a49ac60a45d",
+  "target_date": "20261205",
+  "data_asof": "20261128",
+  "data_lag_days": 7,
+  "lookback_window": [
+    "2026-11-05",
+    "2026-12-05"
+  ],
+  "score": "hist_hit104_rate",
+  "selection_unit": "machine",
+  "success_criterion": "エッジの平均が +150枚/台 以上かつ 95%CI 下限 > 0。RB確率版（k7_jug_rb_top3）に劣る場合はこちらを破棄する。",
+  "is_dry_run": false,
+  "picks": [
+    {
+      "machine_number": 3332,
+      "machine_name": "ネオアイムジャグラーEX",
+      "score": 0.642857,
+      "history_days": 14
+    },
+    {
+      "machine_number": 3150,
+      "machine_name": "ファンキージャグラー2",
+      "score": 0.578947,
+      "history_days": 19
+    },
+    {
+      "machine_number": 3328,
+      "machine_name": "ネオアイムジャグラーEX",
+      "score": 0.5625,
+      "history_days": 16
+    }
+  ],
+  "result": null,
+  "plan_digest": "254986b064e536f8"
+}
