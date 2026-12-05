@@ -1,0 +1,38 @@
+{
+  "rule_id": "k7_at_histdiff_ex2026_top3",
+  "hall": "マルハンメガシティ2000-蒲田7",
+  "freeze_hash": "c8c26c0fb1179bcb",
+  "target_date": "20261206",
+  "data_asof": "20261128",
+  "data_lag_days": 8,
+  "lookback_window": [
+    "2026-11-06",
+    "2026-12-06"
+  ],
+  "score": "hist_mean_diff",
+  "selection_unit": "machine",
+  "success_criterion": "判定はフォワードのみ。フォワード30エントリー日を経過した時点で edge 平均が +300枚/台 以上かつ 95%CI 下限 > 0 であること。満たさなければ『AT履歴差枚による台選択』は破棄し、AT系スコアの派生はこの1本で打ち止めとする（元ルールの success_criterion をそのまま引き継ぐ。除外以外は一切変えていない）。",
+  "is_dry_run": false,
+  "picks": [
+    {
+      "machine_number": 3099,
+      "machine_name": "革命機ヴァルヴレイヴ2",
+      "score": 3145.454545,
+      "history_days": 22
+    },
+    {
+      "machine_number": 3107,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 2968.421053,
+      "history_days": 19
+    },
+    {
+      "machine_number": 3053,
+      "machine_name": "ミリオンゴッド‐神々の軌跡‐",
+      "score": 2406.25,
+      "history_days": 16
+    }
+  ],
+  "result": null,
+  "plan_digest": "33a373c03c4d40ba"
+}
