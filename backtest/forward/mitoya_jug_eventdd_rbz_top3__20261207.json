@@ -1,0 +1,38 @@
+{
+  "rule_id": "mitoya_jug_eventdd_rbz_top3",
+  "hall": "みとや大森町店",
+  "freeze_hash": "ee07f55cce1c5154",
+  "target_date": "20261207",
+  "data_asof": "20261129",
+  "data_lag_days": 8,
+  "lookback_window": [
+    "2026-11-07",
+    "2026-12-07"
+  ],
+  "score": "hist_mean_rb_prob_model_z",
+  "selection_unit": "machine",
+  "success_criterion": "【重要】このルールは既存ルールの失敗を見た後に作られた変種であり、バックテストの数値を採否根拠にしてはならない。判定はフォワードテストのみで行う。フォワード20エントリー日を経過した時点で edge 平均が +200枚/台 以上かつ 95%CI 下限 > 0 であること。満たさなければ破棄。またRB確率系のバリアントはこの1本で打ち止めとし、これ以上の派生を作らない。",
+  "is_dry_run": false,
+  "picks": [
+    {
+      "machine_number": 724,
+      "machine_name": "ミスタージャグラー",
+      "score": 0.471013,
+      "history_days": 18
+    },
+    {
+      "machine_number": 731,
+      "machine_name": "ファンキージャグラー2",
+      "score": 0.456399,
+      "history_days": 19
+    },
+    {
+      "machine_number": 660,
+      "machine_name": "マイジャグラーⅥ",
+      "score": 0.368558,
+      "history_days": 23
+    }
+  ],
+  "result": null,
+  "plan_digest": "0b1df0e3219b5a52"
+}

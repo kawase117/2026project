@@ -1,0 +1,113 @@
+{
+  "rule_id": "k7_monday_model_gratio_top2",
+  "hall": "マルハンメガシティ2000-蒲田7",
+  "freeze_hash": "678fec8decdec048",
+  "target_date": "20261207",
+  "data_asof": "20261128",
+  "data_lag_days": 9,
+  "lookback_window": [
+    "2026-11-07",
+    "2026-12-07"
+  ],
+  "score": "hist_model_gratio_mean_diff",
+  "selection_unit": "machine_model",
+  "success_criterion": "フォワードで月曜20エントリー日を経過した時点で、picks の平均差枚が同日ホール平均に対して +300枚/台 以上、かつ 95%CI 下限 > 0 であること。満たさなければ破棄し、蒲田7の曜日仕掛けを機種粒度で狙う路線はこの1本で打ち止めとする。バックテストの結果は採否根拠にしない（in-sample。曜日の指定は instinct 由来で事後発見ではないが、score と top_n の組み合わせは今回初めて決めたので in-sample 評価は甘い方向に歪む）。",
+  "is_dry_run": false,
+  "models": [
+    {
+      "machine_name": "いざ！番長",
+      "score": 458.520983,
+      "history_rows": 74,
+      "machines": [
+        2317,
+        2318,
+        2319,
+        2320,
+        2321
+      ]
+    },
+    {
+      "machine_name": "ミスタージャグラー",
+      "score": 457.318272,
+      "history_rows": 115,
+      "machines": [
+        3310,
+        3311,
+        3312,
+        3313,
+        3314,
+        3315
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "machine_number": 2317,
+      "machine_name": "いざ！番長",
+      "score": 458.520983,
+      "history_days": 74
+    },
+    {
+      "machine_number": 2318,
+      "machine_name": "いざ！番長",
+      "score": 458.520983,
+      "history_days": 74
+    },
+    {
+      "machine_number": 2319,
+      "machine_name": "いざ！番長",
+      "score": 458.520983,
+      "history_days": 74
+    },
+    {
+      "machine_number": 2320,
+      "machine_name": "いざ！番長",
+      "score": 458.520983,
+      "history_days": 74
+    },
+    {
+      "machine_number": 2321,
+      "machine_name": "いざ！番長",
+      "score": 458.520983,
+      "history_days": 74
+    },
+    {
+      "machine_number": 3310,
+      "machine_name": "ミスタージャグラー",
+      "score": 457.318272,
+      "history_days": 115
+    },
+    {
+      "machine_number": 3311,
+      "machine_name": "ミスタージャグラー",
+      "score": 457.318272,
+      "history_days": 115
+    },
+    {
+      "machine_number": 3312,
+      "machine_name": "ミスタージャグラー",
+      "score": 457.318272,
+      "history_days": 115
+    },
+    {
+      "machine_number": 3313,
+      "machine_name": "ミスタージャグラー",
+      "score": 457.318272,
+      "history_days": 115
+    },
+    {
+      "machine_number": 3314,
+      "machine_name": "ミスタージャグラー",
+      "score": 457.318272,
+      "history_days": 115
+    },
+    {
+      "machine_number": 3315,
+      "machine_name": "ミスタージャグラー",
+      "score": 457.318272,
+      "history_days": 115
+    }
+  ],
+  "result": null,
+  "plan_digest": "70d44c428b90ce95"
+}

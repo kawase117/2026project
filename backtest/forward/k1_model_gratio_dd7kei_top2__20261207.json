@@ -1,0 +1,99 @@
+{
+  "rule_id": "k1_model_gratio_dd7kei_top2",
+  "hall": "マルハンメガシティ2000-蒲田1",
+  "freeze_hash": "a933efebb75c7036",
+  "target_date": "20261207",
+  "data_asof": "20261130",
+  "data_lag_days": 7,
+  "lookback_window": [
+    "2026-11-16",
+    "2026-12-07"
+  ],
+  "score": "hist_model_gratio_mean_diff",
+  "selection_unit": "machine_model",
+  "success_criterion": "フォワード20エントリー日を経過した時点で、指名機種全台の総和ベースedge（対ホール全体同日平均、diff_coins_normalized）の平均が正であり、7日ブロックブートストラップ95%CI下限が0を上回ること。満たさなければ破棄する。判定はフォワードテストのみで行い、バックテスト数値および2026-08-07の観測は採否根拠にしない。",
+  "is_dry_run": false,
+  "models": [
+    {
+      "machine_name": "革命機ヴァルヴレイヴ2",
+      "score": 579.113982,
+      "history_rows": 72,
+      "machines": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2419,
+        2420
+      ]
+    },
+    {
+      "machine_name": "ゴッドイーター リザレクション",
+      "score": 541.114605,
+      "history_rows": 17,
+      "machines": [
+        2416,
+        2417,
+        2418
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "machine_number": 2021,
+      "machine_name": "革命機ヴァルヴレイヴ2",
+      "score": 579.113982,
+      "history_days": 72
+    },
+    {
+      "machine_number": 2022,
+      "machine_name": "革命機ヴァルヴレイヴ2",
+      "score": 579.113982,
+      "history_days": 72
+    },
+    {
+      "machine_number": 2023,
+      "machine_name": "革命機ヴァルヴレイヴ2",
+      "score": 579.113982,
+      "history_days": 72
+    },
+    {
+      "machine_number": 2024,
+      "machine_name": "革命機ヴァルヴレイヴ2",
+      "score": 579.113982,
+      "history_days": 72
+    },
+    {
+      "machine_number": 2419,
+      "machine_name": "革命機ヴァルヴレイヴ2",
+      "score": 579.113982,
+      "history_days": 72
+    },
+    {
+      "machine_number": 2420,
+      "machine_name": "革命機ヴァルヴレイヴ2",
+      "score": 579.113982,
+      "history_days": 72
+    },
+    {
+      "machine_number": 2416,
+      "machine_name": "ゴッドイーター リザレクション",
+      "score": 541.114605,
+      "history_days": 17
+    },
+    {
+      "machine_number": 2417,
+      "machine_name": "ゴッドイーター リザレクション",
+      "score": 541.114605,
+      "history_days": 17
+    },
+    {
+      "machine_number": 2418,
+      "machine_name": "ゴッドイーター リザレクション",
+      "score": 541.114605,
+      "history_days": 17
+    }
+  ],
+  "result": null,
+  "plan_digest": "0f3226e9fa411151"
+}
