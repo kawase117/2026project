@@ -1,0 +1,211 @@
+{
+  "rule_id": "kamata7_model_term60_top3",
+  "hall": "マルハンメガシティ2000-蒲田7",
+  "freeze_hash": "b5bec81d02cedc0e",
+  "target_date": "20261208",
+  "data_asof": "20261128",
+  "data_lag_days": 10,
+  "lookback_window": [
+    "2026-10-09",
+    "2026-12-08"
+  ],
+  "score": "hist_model_mean_edge",
+  "selection_unit": "machine_model",
+  "success_criterion": "判定はフォワードのみ。30エントリー日を経過した時点で edge 平均が +60枚/台 以上、かつ7日ブロックbootstrapの95%CI下限 > 0 であること。過去日の推定は60日窓で +75 枚（当ホール）なので、その半分は取れて然るべき。下回れば『タームで持続する』という主張を当ホールについて棄却し、月次機種選択の派生はこの1本で打ち止めとする。",
+  "is_dry_run": false,
+  "models": [
+    {
+      "machine_name": "戦国乙女4 戦乱に閃く炯眼の軍師",
+      "score": 284.041441,
+      "history_rows": 102,
+      "machines": [
+        2191,
+        2192,
+        2193,
+        2194,
+        2195
+      ]
+    },
+    {
+      "machine_name": "新鬼武者3",
+      "score": 245.015534,
+      "history_rows": 244,
+      "machines": [
+        2230,
+        2231,
+        2232,
+        2233,
+        2234
+      ]
+    },
+    {
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_rows": 504,
+      "machines": [
+        3103,
+        3104,
+        3105,
+        3106,
+        3107,
+        3108,
+        3109,
+        3110,
+        3111,
+        3112,
+        3113,
+        3114,
+        3115,
+        3116
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "machine_number": 2191,
+      "machine_name": "戦国乙女4 戦乱に閃く炯眼の軍師",
+      "score": 284.041441,
+      "history_days": 102
+    },
+    {
+      "machine_number": 2192,
+      "machine_name": "戦国乙女4 戦乱に閃く炯眼の軍師",
+      "score": 284.041441,
+      "history_days": 102
+    },
+    {
+      "machine_number": 2193,
+      "machine_name": "戦国乙女4 戦乱に閃く炯眼の軍師",
+      "score": 284.041441,
+      "history_days": 102
+    },
+    {
+      "machine_number": 2194,
+      "machine_name": "戦国乙女4 戦乱に閃く炯眼の軍師",
+      "score": 284.041441,
+      "history_days": 102
+    },
+    {
+      "machine_number": 2195,
+      "machine_name": "戦国乙女4 戦乱に閃く炯眼の軍師",
+      "score": 284.041441,
+      "history_days": 102
+    },
+    {
+      "machine_number": 2230,
+      "machine_name": "新鬼武者3",
+      "score": 245.015534,
+      "history_days": 244
+    },
+    {
+      "machine_number": 2231,
+      "machine_name": "新鬼武者3",
+      "score": 245.015534,
+      "history_days": 244
+    },
+    {
+      "machine_number": 2232,
+      "machine_name": "新鬼武者3",
+      "score": 245.015534,
+      "history_days": 244
+    },
+    {
+      "machine_number": 2233,
+      "machine_name": "新鬼武者3",
+      "score": 245.015534,
+      "history_days": 244
+    },
+    {
+      "machine_number": 2234,
+      "machine_name": "新鬼武者3",
+      "score": 245.015534,
+      "history_days": 244
+    },
+    {
+      "machine_number": 3103,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    },
+    {
+      "machine_number": 3104,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    },
+    {
+      "machine_number": 3105,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    },
+    {
+      "machine_number": 3106,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    },
+    {
+      "machine_number": 3107,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    },
+    {
+      "machine_number": 3108,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    },
+    {
+      "machine_number": 3109,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    },
+    {
+      "machine_number": 3110,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    },
+    {
+      "machine_number": 3111,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    },
+    {
+      "machine_number": 3112,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    },
+    {
+      "machine_number": 3113,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    },
+    {
+      "machine_number": 3114,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    },
+    {
+      "machine_number": 3115,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    },
+    {
+      "machine_number": 3116,
+      "machine_name": "革命機ヴァルヴレイヴ",
+      "score": 238.743578,
+      "history_days": 504
+    }
+  ],
+  "result": null,
+  "plan_digest": "fa1c600fcbdcf203"
+}
